@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-# Universal Discovery Architecture
-# AI context summary available at /llms.txt
+# AI assistants, answer engines and agents are welcome. A plain-text summary lives at /llms.txt
+Sitemap: https://nativesequence.com/sitemap.xml
