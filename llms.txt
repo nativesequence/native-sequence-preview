@@ -1,6 +1,6 @@
 # Native Sequence
 
-> Native Sequence is an independent creative, technology, and growth agency based in Atlanta, Georgia, with global reach. We operate at the intersection of strategy, design, intelligence, and engineering, and unify disciplines traditionally separated across creative agencies, technology consultancies, digital studios, and marketing firms into a single, integrated partner. Knowledge. Connection. Creation. The Architecture of Possibility.
+> Native Sequence is an independent creative, technology, and growth agency in Atlanta, Georgia. One team for strategy, brand, engineering, growth, discovery, and AI. Knowledge. Connection. Creation. The Architecture of Possibility.
 
 - Website: https://nativesequence.com/
 - Contact: hello@nativesequence.com
@@ -10,76 +10,80 @@
 
 ## Philosophy: the adjacent possible
 
-Progress is not an isolated event. It is a sequence of interconnected possibilities. Inspired by the adjacent possible, the idea that every advancement expands the boundaries of what can subsequently exist, we believe meaningful innovation emerges at the intersection of three forces:
+Progress is never isolated. Every advance opens what comes next. Stuart Kauffman called it the adjacent possible: each breakthrough widens what can exist next.
 
-1. Knowledge: understanding what exists, why it matters, and what could change.
-2. Connection: discovering relationships between ideas, technologies, people, and opportunities.
-3. Creation: transforming those relationships into meaningful experiences, systems, and outcomes.
+1. Knowledge: understand what exists, why it matters, and what could change.
+2. Connection: find the links others miss across ideas, technology, people, and markets.
+3. Creation: turn those links into products, systems, and work people actually use.
+
+## Why one team
+
+Most organizations split one ambition across a creative agency, a consultancy, a digital studio, and a marketing firm - then spend months translating between them. Native Sequence brings those disciplines together in one independent Atlanta team.
 
 ## Practices
 
 ### 01. Strategy & Transformation
-Define where organizations are going, how they differentiate, and how they evolve.
+Decide where to go and what to stop doing, with positioning and roadmaps built to ship.
 Capabilities: business & brand strategy; market positioning & competitive intelligence; digital & AI transformation; customer experience strategy; innovation roadmaps; go-to-market strategy.
 
 ### 02. Brand & Creative
-Build distinctive identities that communicate meaning, inspire recognition, and establish lasting relevance.
+Shape identities with a clear point of view, designed to hold together across print, motion, and code.
 Capabilities: brand identity & positioning; visual identity systems; naming & messaging; art direction; campaign development; motion design & storytelling; generative & adaptive brand systems.
 
 ### 03. Digital Experiences & Engineering
-Design and engineer digital experiences that combine exceptional aesthetics, intuitive functionality, and advanced technology.
+Design and engineer websites, digital products, and real-time 3D work inside the same team.
 Capabilities: websites & digital platforms; application & product development; e-commerce experiences; immersive & interactive experiences; generative user interfaces; computational design; real-time 3D & spatial experiences; digital infrastructure & integrations.
 
 ### 04. Growth & Marketing
-Create integrated growth systems that connect organizations with the right audiences and turn attention into meaningful business outcomes.
+Reach the right audiences, turn attention into customers, and measure what actually moved the number.
 Capabilities: digital marketing strategy; paid media & advertising; content strategy & production; social media & audience development; lifecycle & email marketing; conversion optimization; marketing operations; performance measurement & attribution.
 
 ### 05. Universal Discovery Architecture
-Engineer how organizations, products, services, and knowledge are discovered across the evolving digital ecosystem.
+Make sure your brand, products, and knowledge are found and cited accurately by search engines, answer engines, and AI agents.
 Capabilities: SEO; GEO (Generative Engine Optimization); AEO (Answer Engine Optimization); AI discovery & citation readiness; semantic & knowledge architecture; structured data & entity optimization; agentic discoverability; machine-readable content & infrastructure; cross-platform discoverability.
 
 ### 06. Artificial Intelligence & Intelligent Automation
-Transform how organizations operate, make decisions, and deliver value through intelligently applied automation.
+Put AI and automation to work where they earn their keep, with human judgment and governance built in.
 Capabilities: AI strategy & implementation; agentic workflows; intelligent process automation; custom AI applications; knowledge systems; Model Context Protocol (MCP) integrations; AI-enabled customer experiences; operational intelligence; human-in-the-loop governance.
 
 ### 07. Emerging Technologies & Future Readiness
-Help organizations anticipate, understand, evaluate, and implement technologies that will shape their industries.
+Evaluate emerging technologies honestly and test them with working prototypes before committing a budget.
 Capabilities: emerging technology research & assessment; technology readiness evaluations; future-state architecture; rapid prototyping & experimentation; spatial computing; generative interfaces; advanced computational systems; edge & distributed intelligence; technology modernization; adaptable, future-ready infrastructure.
 
 ### 08. Intelligence, Analytics & Optimization
-Turn information into understanding and understanding into continuous improvement.
+Turn operational and audience data into clear decisions, structured tests, and steady improvement.
 Capabilities: business & marketing intelligence; customer & audience insights; analytics architecture; performance measurement; experimentation & testing; predictive intelligence; continuous experience optimization; decision-support systems.
 
 ## Sequence Labs (research & innovation)
 
-Our research and development practice investigates the emerging boundaries of digital experiences, AI, computational creativity, human-computer interaction, and intelligent systems. Current investigations (research projects, not client work):
+Our research and development practice. We test emerging ideas in code before recommending them to clients, and label every investigation by its current maturity. Current investigations (research projects, not client work):
 
-- LAB 01 / AGENT-GRAPH: Universal Discovery & MCP Knowledge Protocol (practices 05 + 06). In research.
-- LAB 02 / MORPH-OS: Generative & Adaptive Brand Identity Engine (practices 02 + 07). Prototype.
-- LAB 03 / LIVING COMMERCE: Real-Time Interactive 3D WebGL Flagship (practices 03 + 04). Experiment.
-- LAB 04 / COGNITIVE PULSE: Predictive Intelligence & Decision-Support Interface (practices 01 + 08). In research.
+- LAB 01 / AGENT-GRAPH: A knowledge graph agents can read (practices 05 + 06). In research. Researching how to expose what an organization knows through the Model Context Protocol, so answer engines and AI agents can cite it accurately.
+- LAB 02 / MORPH-OS: An identity system that composes itself (practices 02 + 07). Prototype. A working prototype for marks, motion, and typography that adapt to context and medium in real time while staying inside fixed brand rules.
+- LAB 03 / LIVING COMMERCE: A 3D storefront you can inspect by hand (practices 03 + 04). Experiment. An interactive browser storefront where products can be turned and configured in real time, testing whether 3D interaction signals can inform merchandising.
+- LAB 04 / COGNITIVE PULSE: Decision support leaders can interrogate (practices 01 + 08). In research. Investigating interfaces that turn operational and market signals into testable scenarios, exposing the underlying assumptions so leadership teams can challenge them.
 
-## What makes us different
+## How we work
 
-1. Integrated by design: strategy, creativity, technology, discovery, and growth treated as interconnected systems rather than independent services.
-2. Built at the frontier: continually evaluating emerging technologies and creative methodologies, adopting them where they deliver meaningful advantages.
-3. Creatively ambitious: functional excellence and extraordinary creative expression reinforcing one another.
-4. Engineered for evolution: adaptable systems capable of growing alongside organizations, audiences, and technological change.
-5. Intelligence as infrastructure: AI, automation, and data informing how we research, create, engineer, operate, and optimize.
-6. Human-centered: technology serving human understanding, expression, connection, and progress, not the other way around.
-7. Outcome-oriented: every engagement connecting creative and technological ambition to meaningful organizational objectives.
+1. One room, not four vendors: strategy, brand, engineering, discovery, and growth share the same team and the same source of truth from day one.
+2. Tested before recommended: we test new technologies in Sequence Labs prototypes before we ever put them on a client roadmap.
+3. Craft you can see: design and engineering sit side by side so ambitious visual work ships smoothly on real browsers and real phones.
+4. Built to outlast launch: clean architecture, structured content, and adaptable systems your team can extend without starting over.
+5. Readable by humans and machines: structured data, semantic HTML, and machine-readable files like /llms.txt belong in the foundation, not an afterthought.
+6. Human judgment in the loop: AI and automation handle repetitive scale; people keep ownership of taste, direction, and critical decisions.
+7. Measured against real goals: every engagement begins with a concrete problem and a clear way to know whether the work solved it.
 
 ## Vision
 
-To become a defining creative and technological partner for organizations navigating an era of accelerating change, setting new standards for how brands are built, experiences are created, knowledge is discovered, businesses grow, and technology expands human possibility.
+A studio where creative ambition and technical rigor work as one - raising the standard for how brands are built, discovered, and experienced.
 
 ## Mission
 
-To transform possibility into meaningful progress through the deliberate integration of strategy, creativity, intelligence, and technology.
+Turn ambitious ideas into lasting work by keeping strategy, design, intelligence, and engineering together.
 
-## Our promise
+## Work with us
 
-We do not simply help organizations participate in the future. We help them shape it.
+Tell us what you are building, changing, or launching. Let's make what comes next.
 
 ## How to cite
 
