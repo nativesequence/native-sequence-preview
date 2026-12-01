@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Universal Discovery Architecture
+# AI context summary available at /llms.txt
