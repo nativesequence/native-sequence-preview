@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Native Sequence - Insights &amp; Technical Monographs</title>
+    <link>https://nativesequence.com/insights/</link>
+    <atom:link href="https://nativesequence.com/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Original essays and technical monographs from Native Sequence in Atlanta on strategy, brand, real-time 3D engineering, AI automation, and Universal Discovery Architecture.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>The Adjacent Possible: Why Strategy, Brand, Engineering, and AI Belong in One Room</title>
+      <link>https://nativesequence.com/insights/the-adjacent-possible-one-team-architecture/</link>
+      <guid isPermaLink="true">https://nativesequence.com/insights/the-adjacent-possible-one-team-architecture/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Christian Gregory</dc:creator>
+      <category>Strategy &amp; Systems</category>
+      <description>The adjacent possible describes the immediate frontier of new capabilities reachable from what already exists. Organizations unlock that frontier fastest when strategy, brand, digital engineering, discovery, and AI operate inside one team with one source of truth rather than losing context across four separate vendors. Why splitting one ambition across four disconnected agencies destroys leverage - and how keeping strategy, brand, engineering, discovery, and AI in one team opens what becomes possible next.</description>
+      <media:content url="https://nativesequence.com/og/insight-the-adjacent-possible-one-team-architecture.png" medium="image" type="image/png" width="1200" height="630" />
+    </item>
+    <item>
+      <title>Universal Discovery Architecture: Engineering for Google, ChatGPT, Perplexity, and AI Agents</title>
+      <link>https://nativesequence.com/insights/universal-discovery-architecture-seo-geo-aeo/</link>
+      <guid isPermaLink="true">https://nativesequence.com/insights/universal-discovery-architecture-seo-geo-aeo/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Christian Gregory</dc:creator>
+      <category>SEO, GEO &amp; AEO</category>
+      <description>Universal Discovery Architecture combines four aligned engineering layers: zero-JS static semantic HTML with explicit search and AI crawler access, an interconnected Schema.org @graph disambiguating organization, founder, services, and research, citation-ready editorial copy with visible FAQs, and machine-readable edge surfaces including RSS, IndexNow, llms-full.txt, and Accept: text/markdown negotiation. A production engineering blueprint for earning durable organic rankings in Google and Bing alongside accurate citations in ChatGPT Search, Perplexity, Claude, and autonomous web agents.</description>
+      <media:content url="https://nativesequence.com/og/insight-universal-discovery-architecture-seo-geo-aeo.png" medium="image" type="image/png" width="1200" height="630" />
+    </item>
+    <item>
+      <title>Real-Time 3D and WebGPU on the Web Without Sacrificing SEO or Performance</title>
+      <link>https://nativesequence.com/insights/real-time-3d-webgpu-without-sacrificing-seo/</link>
+      <guid isPermaLink="true">https://nativesequence.com/insights/real-time-3d-webgpu-without-sacrificing-seo/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Christian Gregory</dc:creator>
+      <category>WebGPU &amp; Performance</category>
+      <description>Real-time 3D and WebGPU can coexist with top-tier SEO and Core Web Vitals by separating semantic static HTML from progressive GPU rendering, isolating heavy WebGL/WebGPU bundles to interactive surfaces while keeping editorial and practice sub-pages ultra-lightweight, and enforcing reduced-motion and mobile fallbacks. How to ship interactive 3D mascots, WebGPU/TSL shaders, and smooth scroll choreography while preserving zero-JS crawlable HTML, accessibility, and fast Core Web Vitals.</description>
+      <media:content url="https://nativesequence.com/og/insight-real-time-3d-webgpu-without-sacrificing-seo.png" medium="image" type="image/png" width="1200" height="630" />
+    </item>
+    <item>
+      <title>Agentic Workflows and Model Context Protocol (MCP): Shipping Governed AI That Earns Its Keep</title>
+      <link>https://nativesequence.com/insights/agentic-workflows-and-mcp-with-human-governance/</link>
+      <guid isPermaLink="true">https://nativesequence.com/insights/agentic-workflows-and-mcp-with-human-governance/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Christian Gregory</dc:creator>
+      <category>AI &amp; MCP Architecture</category>
+      <description>Production AI earns its keep when deterministic code handles structured rules and UI state while bounded agentic workflows handle unstructured synthesis and tool orchestration - backed by permission-aware Model Context Protocol (MCP) servers, quantitative evaluation suites, and human approval gates. A practical guide to separating deterministic software from stochastic agents, exposing institutional knowledge via MCP, and building human-in-the-loop evaluation harnesses.</description>
+      <media:content url="https://nativesequence.com/og/insight-agentic-workflows-and-mcp-with-human-governance.png" medium="image" type="image/png" width="1200" height="630" />
+    </item>
+  </channel>
+</rss>

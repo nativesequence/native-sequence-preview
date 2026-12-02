@@ -1,0 +1,414 @@
+{
+  "schemaVersion": "1.2.0-experimental",
+  "readOnly": true,
+  "classification": {
+    "standard": "Custom JSON capability manifest (experimental convention, not a search ranking factor)",
+    "environment": "production",
+    "indexable": true,
+    "updatedAt": "2026-12-02"
+  },
+  "organization": {
+    "name": "Native Sequence",
+    "legalName": "Native Sequence",
+    "alternateNames": [
+      "NativeSequence",
+      "Native Sequence Agency"
+    ],
+    "canonicalOrigin": "https://nativesequence.com",
+    "location": {
+      "city": "Atlanta",
+      "region": "Georgia",
+      "regionCode": "GA",
+      "country": "United States",
+      "countryCode": "US"
+    },
+    "founder": {
+      "name": "Christian Gregory",
+      "role": "Founder"
+    },
+    "contactEmail": "hello@nativesequence.com",
+    "sameAs": [
+      "https://github.com/nativesequence"
+    ],
+    "tagline": "The Architecture of Possibility.",
+    "triad": [
+      "Knowledge",
+      "Connection",
+      "Creation"
+    ],
+    "description": "Native Sequence is an independent creative, technology, and growth studio in Atlanta, Georgia - uniting four disciplines and eight specialized practices in one team."
+  },
+  "discoverySurfaces": {
+    "robotsTxt": "https://nativesequence.com/robots.txt",
+    "sitemapXml": "https://nativesequence.com/sitemap.xml",
+    "rssXml": "https://nativesequence.com/rss.xml",
+    "llmsTxt": "https://nativesequence.com/llms.txt",
+    "llmsFullTxt": "https://nativesequence.com/llms-full.txt",
+    "markdownNegotiation": {
+      "supported": true,
+      "header": "Accept: text/markdown",
+      "alternatePattern": "https://nativesequence.com<route>index.md"
+    }
+  },
+  "disciplines": [
+    {
+      "id": "strategy-intelligence",
+      "roman": "I",
+      "name": "Strategy & Intelligence",
+      "summary": "Clarify where to compete, read the market honestly, and turn live signals into clear decisions.",
+      "practiceIds": [
+        "01",
+        "08"
+      ],
+      "hubAnchorUrl": "https://nativesequence.com/practices/#strategy-intelligence"
+    },
+    {
+      "id": "brand-digital-experience",
+      "roman": "II",
+      "name": "Brand & Digital Experience",
+      "summary": "Build identities with a point of view and engineer flagship websites, products, and real-time 3D inside one team.",
+      "practiceIds": [
+        "02",
+        "03"
+      ],
+      "hubAnchorUrl": "https://nativesequence.com/practices/#brand-digital-experience"
+    },
+    {
+      "id": "ai-emerging-systems",
+      "roman": "III",
+      "name": "AI & Emerging Systems",
+      "summary": "Ship governed AI workflows in production and test frontier technology in code before committing a budget.",
+      "practiceIds": [
+        "06",
+        "07"
+      ],
+      "hubAnchorUrl": "https://nativesequence.com/practices/#ai-emerging-systems"
+    },
+    {
+      "id": "discovery-growth",
+      "roman": "IV",
+      "name": "Discovery & Growth",
+      "summary": "Make brands legible to search, answer engines, and AI agents - then turn attention into measurable growth.",
+      "practiceIds": [
+        "05",
+        "04"
+      ],
+      "hubAnchorUrl": "https://nativesequence.com/practices/#discovery-growth"
+    }
+  ],
+  "practices": [
+    {
+      "id": "01",
+      "slug": "strategy-transformation",
+      "disciplineId": "strategy-intelligence",
+      "disciplineName": "Strategy & Intelligence",
+      "name": "Strategy & Transformation",
+      "url": "https://nativesequence.com/practices/strategy-transformation/",
+      "markdownUrl": "https://nativesequence.com/practices/strategy-transformation/index.md",
+      "summary": "Decide where to go and what to stop doing, with positioning and roadmaps built to ship.",
+      "directAnswer": "Native Sequence Strategy & Transformation aligns business positioning, customer experience, data readiness, and AI transformation into one executable roadmap. Because our strategists sit in the same room as our designers, engineers, and growth specialists, every recommendation is built to ship rather than sit in a slide deck.",
+      "homepageCapabilities": [
+        "Business & brand strategy",
+        "Market positioning",
+        "Digital & AI transformation",
+        "Go-to-market roadmaps"
+      ],
+      "capabilities": [
+        "Business & brand strategy",
+        "Market positioning & competitive intelligence",
+        "Digital & AI transformation",
+        "Customer experience strategy",
+        "Innovation roadmaps",
+        "Go-to-market strategy"
+      ],
+      "faqCount": 3
+    },
+    {
+      "id": "02",
+      "slug": "brand-creative",
+      "disciplineId": "brand-digital-experience",
+      "disciplineName": "Brand & Digital Experience",
+      "name": "Brand & Creative",
+      "url": "https://nativesequence.com/practices/brand-creative/",
+      "markdownUrl": "https://nativesequence.com/practices/brand-creative/index.md",
+      "summary": "Shape identities with a clear point of view, designed to hold together across print, motion, and code.",
+      "directAnswer": "Native Sequence Brand & Creative designs distinctive visual, verbal, motion, and adaptive brand systems engineered to perform across print, film, and live code. By building identity systems alongside software engineers, we prevent brand guidelines from breaking down in production products and campaigns.",
+      "homepageCapabilities": [
+        "Visual identity systems",
+        "Naming & messaging",
+        "Motion & storytelling",
+        "Adaptive brand systems"
+      ],
+      "capabilities": [
+        "Brand identity & positioning",
+        "Visual identity systems",
+        "Naming & messaging",
+        "Art direction",
+        "Campaign development",
+        "Motion design & storytelling",
+        "Generative & adaptive brand systems"
+      ],
+      "faqCount": 3
+    },
+    {
+      "id": "03",
+      "slug": "digital-experiences-engineering",
+      "disciplineId": "brand-digital-experience",
+      "disciplineName": "Brand & Digital Experience",
+      "name": "Digital Experiences & Engineering",
+      "url": "https://nativesequence.com/practices/digital-experiences-engineering/",
+      "markdownUrl": "https://nativesequence.com/practices/digital-experiences-engineering/index.md",
+      "summary": "Design and engineer websites, digital products, and real-time 3D work inside the same team.",
+      "directAnswer": "Native Sequence Digital Experiences & Engineering builds flagship websites, custom applications, e-commerce platforms, and real-time 3D WebGPU experiences inside one team. Every build pairs edge-deployed performance, clean crawlable HTML, and WCAG accessibility with interactive craft that works reliably on real devices.",
+      "homepageCapabilities": [
+        "Websites & digital platforms",
+        "Real-time 3D & spatial web",
+        "Application & product engineering",
+        "Computational & generative UI"
+      ],
+      "capabilities": [
+        "Websites & digital platforms",
+        "Application & product development",
+        "E-commerce experiences",
+        "Immersive & interactive experiences",
+        "Generative user interfaces",
+        "Computational design",
+        "Real-time 3D & spatial experiences",
+        "Digital infrastructure & integrations"
+      ],
+      "faqCount": 3
+    },
+    {
+      "id": "04",
+      "slug": "growth-marketing",
+      "disciplineId": "discovery-growth",
+      "disciplineName": "Discovery & Growth",
+      "name": "Growth & Marketing",
+      "url": "https://nativesequence.com/practices/growth-marketing/",
+      "markdownUrl": "https://nativesequence.com/practices/growth-marketing/index.md",
+      "summary": "Reach the right audiences, turn attention into customers, and measure what actually moved the number.",
+      "directAnswer": "Native Sequence Growth & Marketing connects differentiated creative, high-converting landing architecture, paid media, content distribution, lifecycle email, and clean attribution into one measurable demand system - focused on qualified pipeline and revenue rather than vanity impressions.",
+      "homepageCapabilities": [
+        "Growth & demand strategy",
+        "Content architecture",
+        "Conversion optimization",
+        "Attribution & measurement"
+      ],
+      "capabilities": [
+        "Digital marketing strategy",
+        "Paid media & advertising",
+        "Content strategy & production",
+        "Social media & audience development",
+        "Lifecycle & email marketing",
+        "Conversion optimization",
+        "Marketing operations",
+        "Performance measurement & attribution"
+      ],
+      "faqCount": 3
+    },
+    {
+      "id": "05",
+      "slug": "universal-discovery-architecture",
+      "disciplineId": "discovery-growth",
+      "disciplineName": "Discovery & Growth",
+      "name": "Universal Discovery Architecture",
+      "url": "https://nativesequence.com/practices/universal-discovery-architecture/",
+      "markdownUrl": "https://nativesequence.com/practices/universal-discovery-architecture/index.md",
+      "summary": "Make sure your brand, products, and knowledge are found and cited accurately by search engines, answer engines, and AI agents.",
+      "directAnswer": "Universal Discovery Architecture is Native Sequence’s dedicated practice for earning top organic rankings in Google and Bing alongside accurate, high-share citations in ChatGPT Search, Perplexity, Claude, Google AI Overviews, and autonomous agents - uniting crawlable static HTML, Schema.org entity graphs, citation-ready content, and machine-readable feeds.",
+      "homepageCapabilities": [
+        "SEO, GEO & AEO",
+        "Semantic & entity architecture",
+        "Agentic discoverability",
+        "Machine-readable infrastructure"
+      ],
+      "capabilities": [
+        "SEO",
+        "GEO - Generative Engine Optimization",
+        "AEO - Answer Engine Optimization",
+        "AI discovery & citation readiness",
+        "Semantic & knowledge architecture",
+        "Structured data & entity optimization",
+        "Agentic discoverability",
+        "Machine-readable content & infrastructure",
+        "Cross-platform discoverability"
+      ],
+      "faqCount": 3
+    },
+    {
+      "id": "06",
+      "slug": "artificial-intelligence-automation",
+      "disciplineId": "ai-emerging-systems",
+      "disciplineName": "AI & Emerging Systems",
+      "name": "Artificial Intelligence & Intelligent Automation",
+      "url": "https://nativesequence.com/practices/artificial-intelligence-automation/",
+      "markdownUrl": "https://nativesequence.com/practices/artificial-intelligence-automation/index.md",
+      "summary": "Put AI and automation to work where they earn their keep, with human judgment and governance built in.",
+      "directAnswer": "Native Sequence Artificial Intelligence & Intelligent Automation engineers production AI applications, agentic workflows, organizational knowledge systems, and Model Context Protocol (MCP) integrations bounded by quantitative evaluation suites and human-in-the-loop governance.",
+      "homepageCapabilities": [
+        "Agentic workflows",
+        "Custom AI applications",
+        "MCP & knowledge systems",
+        "Human-in-the-loop governance"
+      ],
+      "capabilities": [
+        "AI strategy & implementation",
+        "Agentic workflows",
+        "Intelligent process automation",
+        "Custom AI applications",
+        "Knowledge systems",
+        "Model Context Protocol (MCP) integrations",
+        "AI-enabled customer experiences",
+        "Operational intelligence",
+        "Human-in-the-loop governance"
+      ],
+      "faqCount": 3
+    },
+    {
+      "id": "07",
+      "slug": "emerging-technologies-future-readiness",
+      "disciplineId": "ai-emerging-systems",
+      "disciplineName": "AI & Emerging Systems",
+      "name": "Emerging Technologies & Future Readiness",
+      "url": "https://nativesequence.com/practices/emerging-technologies-future-readiness/",
+      "markdownUrl": "https://nativesequence.com/practices/emerging-technologies-future-readiness/index.md",
+      "summary": "Evaluate emerging technologies honestly and test them with working prototypes before committing a budget.",
+      "directAnswer": "Native Sequence Emerging Technologies & Future Readiness evaluates frontier capabilities - WebGPU, spatial computing, generative interfaces, edge intelligence, and autonomous architectures - against maturity, cost, security, and business fit, testing ideas in working Sequence Labs prototypes before clients commit full budgets.",
+      "homepageCapabilities": [
+        "Technology readiness evaluations",
+        "Rapid R&D prototyping",
+        "Spatial & computational systems",
+        "Future-state architecture"
+      ],
+      "capabilities": [
+        "Emerging technology research & assessment",
+        "Technology readiness evaluations",
+        "Future-state architecture",
+        "Rapid prototyping & experimentation",
+        "Spatial computing",
+        "Generative interfaces",
+        "Advanced computational systems",
+        "Edge & distributed intelligence",
+        "Technology modernization",
+        "Adaptable, future-ready infrastructure"
+      ],
+      "faqCount": 3
+    },
+    {
+      "id": "08",
+      "slug": "intelligence-analytics-optimization",
+      "disciplineId": "strategy-intelligence",
+      "disciplineName": "Strategy & Intelligence",
+      "name": "Intelligence, Analytics & Optimization",
+      "url": "https://nativesequence.com/practices/intelligence-analytics-optimization/",
+      "markdownUrl": "https://nativesequence.com/practices/intelligence-analytics-optimization/index.md",
+      "summary": "Turn operational and audience data into clear decisions, structured tests, and steady improvement.",
+      "directAnswer": "Native Sequence Intelligence, Analytics & Optimization turns operational, product, and audience signals into trustworthy instrumentation, structured experimentation, and decision-support systems that leadership teams can interrogate and act on with confidence.",
+      "homepageCapabilities": [
+        "Analytics architecture",
+        "Experimentation & testing",
+        "Decision-support systems",
+        "Continuous optimization"
+      ],
+      "capabilities": [
+        "Business & marketing intelligence",
+        "Customer & audience insights",
+        "Analytics architecture",
+        "Performance measurement",
+        "Experimentation & testing",
+        "Predictive intelligence",
+        "Continuous experience optimization",
+        "Decision-support systems"
+      ],
+      "faqCount": 3
+    }
+  ],
+  "sequenceLabs": [
+    {
+      "code": "LAB 01",
+      "name": "AGENT-GRAPH",
+      "title": "A knowledge graph agents can read",
+      "status": "In research",
+      "practices": [
+        "05",
+        "06"
+      ]
+    },
+    {
+      "code": "LAB 02",
+      "name": "MORPH-OS",
+      "title": "An identity system that composes itself",
+      "status": "Prototype",
+      "practices": [
+        "02",
+        "07"
+      ]
+    },
+    {
+      "code": "LAB 03",
+      "name": "LIVING COMMERCE",
+      "title": "A 3D storefront you can inspect by hand",
+      "status": "Experiment",
+      "practices": [
+        "03",
+        "04"
+      ]
+    },
+    {
+      "code": "LAB 04",
+      "name": "COGNITIVE PULSE",
+      "title": "Decision support leaders can interrogate",
+      "status": "In research",
+      "practices": [
+        "01",
+        "08"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "slug": "the-adjacent-possible-one-team-architecture",
+      "title": "The Adjacent Possible: Why Strategy, Brand, Engineering, and AI Belong in One Room",
+      "topic": "Strategy & Systems",
+      "author": "Christian Gregory",
+      "publishedDate": "2026-12-01",
+      "modifiedDate": "2026-12-01",
+      "url": "https://nativesequence.com/insights/the-adjacent-possible-one-team-architecture/",
+      "markdownUrl": "https://nativesequence.com/insights/the-adjacent-possible-one-team-architecture/index.md",
+      "directAnswer": "The adjacent possible describes the immediate frontier of new capabilities reachable from what already exists. Organizations unlock that frontier fastest when strategy, brand, digital engineering, discovery, and AI operate inside one team with one source of truth rather than losing context across four separate vendors."
+    },
+    {
+      "slug": "universal-discovery-architecture-seo-geo-aeo",
+      "title": "Universal Discovery Architecture: Engineering for Google, ChatGPT, Perplexity, and AI Agents",
+      "topic": "SEO, GEO & AEO",
+      "author": "Christian Gregory",
+      "publishedDate": "2026-12-01",
+      "modifiedDate": "2026-12-01",
+      "url": "https://nativesequence.com/insights/universal-discovery-architecture-seo-geo-aeo/",
+      "markdownUrl": "https://nativesequence.com/insights/universal-discovery-architecture-seo-geo-aeo/index.md",
+      "directAnswer": "Universal Discovery Architecture combines four aligned engineering layers: zero-JS static semantic HTML with explicit search and AI crawler access, an interconnected Schema.org @graph disambiguating organization, founder, services, and research, citation-ready editorial copy with visible FAQs, and machine-readable edge surfaces including RSS, IndexNow, llms-full.txt, and Accept: text/markdown negotiation."
+    },
+    {
+      "slug": "real-time-3d-webgpu-without-sacrificing-seo",
+      "title": "Real-Time 3D and WebGPU on the Web Without Sacrificing SEO or Performance",
+      "topic": "WebGPU & Performance",
+      "author": "Christian Gregory",
+      "publishedDate": "2026-12-01",
+      "modifiedDate": "2026-12-01",
+      "url": "https://nativesequence.com/insights/real-time-3d-webgpu-without-sacrificing-seo/",
+      "markdownUrl": "https://nativesequence.com/insights/real-time-3d-webgpu-without-sacrificing-seo/index.md",
+      "directAnswer": "Real-time 3D and WebGPU can coexist with top-tier SEO and Core Web Vitals by separating semantic static HTML from progressive GPU rendering, isolating heavy WebGL/WebGPU bundles to interactive surfaces while keeping editorial and practice sub-pages ultra-lightweight, and enforcing reduced-motion and mobile fallbacks."
+    },
+    {
+      "slug": "agentic-workflows-and-mcp-with-human-governance",
+      "title": "Agentic Workflows and Model Context Protocol (MCP): Shipping Governed AI That Earns Its Keep",
+      "topic": "AI & MCP Architecture",
+      "author": "Christian Gregory",
+      "publishedDate": "2026-12-01",
+      "modifiedDate": "2026-12-01",
+      "url": "https://nativesequence.com/insights/agentic-workflows-and-mcp-with-human-governance/",
+      "markdownUrl": "https://nativesequence.com/insights/agentic-workflows-and-mcp-with-human-governance/index.md",
+      "directAnswer": "Production AI earns its keep when deterministic code handles structured rules and UI state while bounded agentic workflows handle unstructured synthesis and tool orchestration - backed by permission-aware Model Context Protocol (MCP) servers, quantitative evaluation suites, and human approval gates."
+    }
+  ]
+}

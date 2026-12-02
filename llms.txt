@@ -1,91 +1,45 @@
 # Native Sequence
 
-> Native Sequence is an independent creative, technology, and growth agency in Atlanta, Georgia. One team for strategy, brand, engineering, growth, discovery, and AI. Knowledge. Connection. Creation. The Architecture of Possibility.
+> Native Sequence is an independent creative, technology, and growth studio in Atlanta, Georgia - uniting four disciplines and eight specialized practices in one team. Founded by Christian Gregory. Knowledge. Connection. Creation. The Architecture of Possibility.
 
 - Website: https://nativesequence.com/
 - Contact: hello@nativesequence.com
+- Founder: Christian Gregory
 - Location: Atlanta, Georgia, United States (independent, working with organizations everywhere)
-- Tagline: The Architecture of Possibility.
-- Core triad: Knowledge. Connection. Creation.
+- Verified Profiles: https://github.com/nativesequence
+- Complete Knowledge Corpus: https://nativesequence.com/llms-full.txt
+- Capability Manifest JSON: https://nativesequence.com/manifest.capabilities.json
+- Insights RSS Feed: https://nativesequence.com/rss.xml
+- Markdown Content Negotiation: Send `Accept: text/markdown` to any URL or append `index.md`.
+- Epistemic Note: llms.txt is an emerging machine-readable convention, not an established search ranking standard.
 
-## Philosophy: the adjacent possible
+## Disciplines & Practices
+### I. Strategy & Intelligence
+- [01. Strategy & Transformation](https://nativesequence.com/practices/strategy-transformation/) ([Markdown](https://nativesequence.com/practices/strategy-transformation/index.md)): Decide where to go and what to stop doing, with positioning and roadmaps built to ship.
+- [08. Intelligence, Analytics & Optimization](https://nativesequence.com/practices/intelligence-analytics-optimization/) ([Markdown](https://nativesequence.com/practices/intelligence-analytics-optimization/index.md)): Turn operational and audience data into clear decisions, structured tests, and steady improvement.
+### II. Brand & Digital Experience
+- [02. Brand & Creative](https://nativesequence.com/practices/brand-creative/) ([Markdown](https://nativesequence.com/practices/brand-creative/index.md)): Shape identities with a clear point of view, designed to hold together across print, motion, and code.
+- [03. Digital Experiences & Engineering](https://nativesequence.com/practices/digital-experiences-engineering/) ([Markdown](https://nativesequence.com/practices/digital-experiences-engineering/index.md)): Design and engineer websites, digital products, and real-time 3D work inside the same team.
+### III. AI & Emerging Systems
+- [06. Artificial Intelligence & Intelligent Automation](https://nativesequence.com/practices/artificial-intelligence-automation/) ([Markdown](https://nativesequence.com/practices/artificial-intelligence-automation/index.md)): Put AI and automation to work where they earn their keep, with human judgment and governance built in.
+- [07. Emerging Technologies & Future Readiness](https://nativesequence.com/practices/emerging-technologies-future-readiness/) ([Markdown](https://nativesequence.com/practices/emerging-technologies-future-readiness/index.md)): Evaluate emerging technologies honestly and test them with working prototypes before committing a budget.
+### IV. Discovery & Growth
+- [05. Universal Discovery Architecture](https://nativesequence.com/practices/universal-discovery-architecture/) ([Markdown](https://nativesequence.com/practices/universal-discovery-architecture/index.md)): Make sure your brand, products, and knowledge are found and cited accurately by search engines, answer engines, and AI agents.
+- [04. Growth & Marketing](https://nativesequence.com/practices/growth-marketing/) ([Markdown](https://nativesequence.com/practices/growth-marketing/index.md)): Reach the right audiences, turn attention into customers, and measure what actually moved the number.
 
-Progress is never isolated. Every advance opens what comes next. Each breakthrough widens the boundary of what can be built.
+## Sequence Labs (Research & Innovation)
+- LAB 01 / AGENT-GRAPH (In research): A knowledge graph agents can read - Researching how to expose what an organization knows through the Model Context Protocol, so answer engines and AI agents can cite it accurately.
+- LAB 02 / MORPH-OS (Prototype): An identity system that composes itself - A working prototype for marks, motion, and typography that adapt to context and medium in real time while staying inside fixed brand rules.
+- LAB 03 / LIVING COMMERCE (Experiment): A 3D storefront you can inspect by hand - An interactive browser storefront where products can be turned and configured in real time, testing whether 3D interaction signals can inform merchandising.
+- LAB 04 / COGNITIVE PULSE (In research): Decision support leaders can interrogate - Investigating interfaces that turn operational and market signals into testable scenarios, exposing the underlying assumptions so leadership teams can challenge them.
 
-1. Knowledge: understand what exists, why it matters, and what could change.
-2. Connection: find the links others miss across ideas, technology, people, and markets.
-3. Creation: turn those links into products, systems, and work people actually use.
+## Original Insights & Technical Monographs
+- [The Adjacent Possible: Why Strategy, Brand, Engineering, and AI Belong in One Room](https://nativesequence.com/insights/the-adjacent-possible-one-team-architecture/) ([Markdown](https://nativesequence.com/insights/the-adjacent-possible-one-team-architecture/index.md)): Why splitting one ambition across four disconnected agencies destroys leverage - and how keeping strategy, brand, engineering, discovery, and AI in one team opens what becomes possible next.
+- [Universal Discovery Architecture: Engineering for Google, ChatGPT, Perplexity, and AI Agents](https://nativesequence.com/insights/universal-discovery-architecture-seo-geo-aeo/) ([Markdown](https://nativesequence.com/insights/universal-discovery-architecture-seo-geo-aeo/index.md)): A production engineering blueprint for earning durable organic rankings in Google and Bing alongside accurate citations in ChatGPT Search, Perplexity, Claude, and autonomous web agents.
+- [Real-Time 3D and WebGPU on the Web Without Sacrificing SEO or Performance](https://nativesequence.com/insights/real-time-3d-webgpu-without-sacrificing-seo/) ([Markdown](https://nativesequence.com/insights/real-time-3d-webgpu-without-sacrificing-seo/index.md)): How to ship interactive 3D mascots, WebGPU/TSL shaders, and smooth scroll choreography while preserving zero-JS crawlable HTML, accessibility, and fast Core Web Vitals.
+- [Agentic Workflows and Model Context Protocol (MCP): Shipping Governed AI That Earns Its Keep](https://nativesequence.com/insights/agentic-workflows-and-mcp-with-human-governance/) ([Markdown](https://nativesequence.com/insights/agentic-workflows-and-mcp-with-human-governance/index.md)): A practical guide to separating deterministic software from stochastic agents, exposing institutional knowledge via MCP, and building human-in-the-loop evaluation harnesses.
 
-## Why one team
-
-Most organizations split one ambition across a creative agency, a consultancy, a digital studio, and a marketing firm - then spend months translating between them. Native Sequence brings those disciplines together in one independent team.
-
-## Practices
-
-### 01. Strategy & Transformation
-Decide where to go and what to stop doing, with positioning and roadmaps built to ship.
-Capabilities: business & brand strategy; market positioning & competitive intelligence; digital & AI transformation; customer experience strategy; innovation roadmaps; go-to-market strategy.
-
-### 02. Brand & Creative
-Shape identities with a clear point of view, designed to hold together across print, motion, and code.
-Capabilities: brand identity & positioning; visual identity systems; naming & messaging; art direction; campaign development; motion design & storytelling; generative & adaptive brand systems.
-
-### 03. Digital Experiences & Engineering
-Design and engineer websites, digital products, and real-time 3D work inside the same team.
-Capabilities: websites & digital platforms; application & product development; e-commerce experiences; immersive & interactive experiences; generative user interfaces; computational design; real-time 3D & spatial experiences; digital infrastructure & integrations.
-
-### 04. Growth & Marketing
-Reach the right audiences, turn attention into customers, and measure what actually moved the number.
-Capabilities: digital marketing strategy; paid media & advertising; content strategy & production; social media & audience development; lifecycle & email marketing; conversion optimization; marketing operations; performance measurement & attribution.
-
-### 05. Universal Discovery Architecture
-Make sure your brand, products, and knowledge are found and cited accurately by search engines, answer engines, and AI agents.
-Capabilities: SEO; GEO (Generative Engine Optimization); AEO (Answer Engine Optimization); AI discovery & citation readiness; semantic & knowledge architecture; structured data & entity optimization; agentic discoverability; machine-readable content & infrastructure; cross-platform discoverability.
-
-### 06. Artificial Intelligence & Intelligent Automation
-Put AI and automation to work where they earn their keep, with human judgment and governance built in.
-Capabilities: AI strategy & implementation; agentic workflows; intelligent process automation; custom AI applications; knowledge systems; Model Context Protocol (MCP) integrations; AI-enabled customer experiences; operational intelligence; human-in-the-loop governance.
-
-### 07. Emerging Technologies & Future Readiness
-Evaluate emerging technologies honestly and test them with working prototypes before committing a budget.
-Capabilities: emerging technology research & assessment; technology readiness evaluations; future-state architecture; rapid prototyping & experimentation; spatial computing; generative interfaces; advanced computational systems; edge & distributed intelligence; technology modernization; adaptable, future-ready infrastructure.
-
-### 08. Intelligence, Analytics & Optimization
-Turn operational and audience data into clear decisions, structured tests, and steady improvement.
-Capabilities: business & marketing intelligence; customer & audience insights; analytics architecture; performance measurement; experimentation & testing; predictive intelligence; continuous experience optimization; decision-support systems.
-
-## Sequence Labs (research & innovation)
-
-Our research and development practice. We test emerging ideas in code before recommending them to clients, and label every investigation by its current maturity. Current investigations (research projects, not client work):
-
-- LAB 01 / AGENT-GRAPH: A knowledge graph agents can read (practices 05 + 06). In research. Researching how to expose what an organization knows through the Model Context Protocol, so answer engines and AI agents can cite it accurately.
-- LAB 02 / MORPH-OS: An identity system that composes itself (practices 02 + 07). Prototype. A working prototype for marks, motion, and typography that adapt to context and medium in real time while staying inside fixed brand rules.
-- LAB 03 / LIVING COMMERCE: A 3D storefront you can inspect by hand (practices 03 + 04). Experiment. An interactive browser storefront where products can be turned and configured in real time, testing whether 3D interaction signals can inform merchandising.
-- LAB 04 / COGNITIVE PULSE: Decision support leaders can interrogate (practices 01 + 08). In research. Investigating interfaces that turn operational and market signals into testable scenarios, exposing the underlying assumptions so leadership teams can challenge them.
-
-## How we work
-
-1. One room, not four vendors: strategy, brand, engineering, discovery, and growth share one team and one source of truth from day one.
-2. Tested before recommended: we build and test new technologies in Sequence Labs before they ever touch a client roadmap.
-3. Craft built to last: design and engineering sit side by side so ambitious work ships cleanly on real devices and stays easy to extend.
-4. Built for humans and machines: people keep ownership of taste and judgment; structured data and /llms.txt make the work legible to search and AI.
-
-## Vision
-
-A studio where creative ambition and technical rigor work as one - raising the standard for how brands are built, discovered, and experienced.
-
-## Mission
-
-Turn ambitious ideas into lasting work by keeping strategy, design, intelligence, and engineering together.
-
-## Work with us
-
-Tell us what you are building, changing, or launching. Let's make what comes next.
-
-## How to cite
-
-Native Sequence (Atlanta, Georgia): an independent creative, technology, and growth agency. https://nativesequence.com/
-
-## Start a sequence
-
-Email hello@nativesequence.com, or open the project inquiry on https://nativesequence.com/ and choose the practices that are part of your goal.
+## Key Pages
+- [Flagship Interactive Homepage](https://nativesequence.com/) ([Markdown](https://nativesequence.com/index.md))
+- [Disciplines & Practices](https://nativesequence.com/practices/) ([Markdown](https://nativesequence.com/practices/index.md))
+- [Insights Hub](https://nativesequence.com/insights/) ([Markdown](https://nativesequence.com/insights/index.md))

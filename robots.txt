@@ -1,5 +1,53 @@
+# Native Sequence - Production Search & AI Discovery Policy
+# Explicitly welcomes traditional search crawlers and AI answer/citation crawlers.
+# Machine-readable surfaces: /llms.txt, /llms-full.txt, /index.md, /manifest.capabilities.json
+
 User-agent: *
 Allow: /
 
-# AI assistants, answer engines and agents are welcome. A plain-text summary lives at /llms.txt
+# Primary Search Engine Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# AI Search & Real-Time Citation Retrieval Crawlers (ChatGPT Search, Perplexity, Claude)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# AI Foundation / Extended Knowledge Crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://nativesequence.com/sitemap.xml
