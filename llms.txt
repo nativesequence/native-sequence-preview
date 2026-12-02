@@ -10,7 +10,7 @@
 
 ## Philosophy: the adjacent possible
 
-Progress is never isolated. Every advance opens what comes next. Stuart Kauffman called it the adjacent possible: each breakthrough widens what can exist next.
+Progress is never isolated. Every advance opens what comes next. Each breakthrough widens the boundary of what can be built.
 
 1. Knowledge: understand what exists, why it matters, and what could change.
 2. Connection: find the links others miss across ideas, technology, people, and markets.
@@ -18,7 +18,7 @@ Progress is never isolated. Every advance opens what comes next. Stuart Kauffman
 
 ## Why one team
 
-Most organizations split one ambition across a creative agency, a consultancy, a digital studio, and a marketing firm - then spend months translating between them. Native Sequence brings those disciplines together in one independent Atlanta team.
+Most organizations split one ambition across a creative agency, a consultancy, a digital studio, and a marketing firm - then spend months translating between them. Native Sequence brings those disciplines together in one independent team.
 
 ## Practices
 
@@ -65,13 +65,10 @@ Our research and development practice. We test emerging ideas in code before rec
 
 ## How we work
 
-1. One room, not four vendors: strategy, brand, engineering, discovery, and growth share the same team and the same source of truth from day one.
-2. Tested before recommended: we test new technologies in Sequence Labs prototypes before we ever put them on a client roadmap.
-3. Craft you can see: design and engineering sit side by side so ambitious visual work ships smoothly on real browsers and real phones.
-4. Built to outlast launch: clean architecture, structured content, and adaptable systems your team can extend without starting over.
-5. Readable by humans and machines: structured data, semantic HTML, and machine-readable files like /llms.txt belong in the foundation, not an afterthought.
-6. Human judgment in the loop: AI and automation handle repetitive scale; people keep ownership of taste, direction, and critical decisions.
-7. Measured against real goals: every engagement begins with a concrete problem and a clear way to know whether the work solved it.
+1. One room, not four vendors: strategy, brand, engineering, discovery, and growth share one team and one source of truth from day one.
+2. Tested before recommended: we build and test new technologies in Sequence Labs before they ever touch a client roadmap.
+3. Craft built to last: design and engineering sit side by side so ambitious work ships cleanly on real devices and stays easy to extend.
+4. Built for humans and machines: people keep ownership of taste and judgment; structured data and /llms.txt make the work legible to search and AI.
 
 ## Vision
 
