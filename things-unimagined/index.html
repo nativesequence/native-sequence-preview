@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex,nofollow,noarchive" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Things Unimagined · An interactive museum of extraordinary ideas</title>
+  <meta name="description" content="The first exhibit is the page itself: scroll through sixty-two powers of ten, from the Planck length to the observable universe, and find where you stand. Things Unimagined is an interactive museum of extraordinary ideas. Featured exhibition: FROM WITHIN, nineteen realms from the Planck length to the observable universe, beginning with one human heartbeat." />
+  <link rel="canonical" href="https://thingsunimagined.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Things Unimagined" />
+  <meta property="og:title" content="Things Unimagined · An interactive museum of extraordinary ideas" />
+  <meta property="og:description" content="Things Unimagined is an interactive museum of extraordinary ideas. Featured exhibition: FROM WITHIN, nineteen realms from the Planck length to the observable universe, beginning with one human heartbeat." />
+  <meta property="og:url" content="https://thingsunimagined.com/" />
+  <meta property="og:image" content="https://thingsunimagined.com/exhibitions/from-within/og/museum.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Card for Things Unimagined: the museum’s aperture mark and name above the words An interactive museum of extraordinary ideas and Beyond the imaginable, over the Warm Vessel’s figure eight of warm light." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image:alt" content="Card for Things Unimagined: the museum’s aperture mark and name above the words An interactive museum of extraordinary ideas and Beyond the imaginable, over the Warm Vessel’s figure eight of warm light." />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#11110F" />
+  <link rel="preload" href="./assets/fonts/the-aperture-2.1.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./assets/fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./assets/fonts/lato-300.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./assets/fonts/nbarchitekt-regular.woff2" as="font" type="font/woff2" crossorigin />
+  <script src="./js/early.js"></script>
+  <link rel="stylesheet" href="./css/fonts.css" />
+  <link rel="stylesheet" href="./css/shell.css" />
+  <link rel="stylesheet" href="./css/museum.css" />
+  <link rel="stylesheet" href="./css/experience.css" />
+  <link rel="icon" href="./assets/brand/favicon.svg" type="image/svg+xml" />
+  <link rel="modulepreload" href="./js/main.js" />
+  <script type="module" src="./js/main.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://thingsunimagined.com/#website","name":"Things Unimagined","url":"https://thingsunimagined.com/","inLanguage":"en","publisher":{"@id":"https://thingsunimagined.com/#museum"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":["Museum","Organization"],"@id":"https://thingsunimagined.com/#museum","name":"Things Unimagined","url":"https://thingsunimagined.com/","description":"An interactive museum of extraordinary ideas.","logo":{"@type":"ImageObject","url":"https://thingsunimagined.com/brand/icon-512.png","width":512,"height":512},"slogan":"Beyond the imaginable.","knowsAbout":["Reality & Universe","Mathematics & Infinity","Life & Emergence","Mind & Intelligence","Civilization & Tomorrow","Invisible Systems","Beyond the Possible"],"hasPart":[{"@id":"https://thingsunimagined.com/exhibitions/from-within/#exhibition"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://thingsunimagined.com/","url":"https://thingsunimagined.com/","name":"Things Unimagined","inLanguage":"en","isPartOf":{"@id":"https://thingsunimagined.com/#website"},"publisher":{"@id":"https://thingsunimagined.com/#museum"},"about":{"@id":"https://thingsunimagined.com/#museum"},"primaryImageOfPage":"https://thingsunimagined.com/exhibitions/from-within/og/museum.jpg"}</script>
+</head>
+<body>
+  <canvas id="field" class="field" aria-hidden="true" tabindex="-1"></canvas>
+  <a class="m-skip" href="#main">Skip to content</a>
+  <header class="m-head">
+    <a class="m-brand brand" data-brand="museum-mark" href="#scale" aria-label="Things Unimagined Home">
+      <span class="m-vh">Things Unimagined</span>
+      <img src="./assets/brand/aperture-avatar.svg" alt="" width="40" height="40" decoding="async" />
+      <img class="m-brand-word" src="./assets/brand/aperture-horizontal-bone.svg" alt="" width="123" height="28" decoding="async" />
+    </a>
+    <div class="nav-cluster">
+      <nav id="nav-pill" class="nav-pill" aria-label="Quick navigation">
+        <a href="#discoveries" data-verb="Explore">Discoveries</a>
+        <span class="nav-pill-sep" aria-hidden="true"></span>
+        <a href="#catalogue" data-verb="Enter">Exhibits</a>
+        <span class="nav-pill-sep" aria-hidden="true"></span>
+        <a href="#collections" data-verb="Inspect">Collections</a>
+        <span class="nav-pill-sep" aria-hidden="true"></span>
+        <a href="https://staging.things-unimagined.pages.dev/atlas/" target="_blank" rel="noopener" data-verb="Read">Atlas</a>
+      </nav>
+      <button id="top-sound-btn" class="top-icon-btn magnetic" type="button" aria-pressed="false" aria-label="Toggle generative ambient sound" title="Toggle generative museum sound" data-verb="Sound">
+        <canvas id="top-sound-wave" width="28" height="18" aria-hidden="true"></canvas>
+      </button>
+      <button class="m-menu-btn magnetic" type="button" popovertarget="m-menu" aria-label="Open the museum menu" data-verb="Menu">Menu</button>
+    </div>
+    <nav class="m-nav" id="m-menu" popover aria-label="Museum">
+      <button class="m-nav-close" type="button" popovertarget="m-menu" popovertargetaction="hide">Close</button>
+      <ul class="m-primary">
+        <li><a href="#catalogue">Exhibitions</a></li>
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="https://staging.things-unimagined.pages.dev/atlas/" target="_blank" rel="noopener">Scientific Atlas</a></li>
+        <li><a href="#discoveries">Experiments</a></li>
+        <li><a href="https://staging.things-unimagined.pages.dev/archive/" target="_blank" rel="noopener">Reality Archive</a></li>
+      </ul>
+      <ul class="m-secondary">
+        <li><a href="https://staging.things-unimagined.pages.dev/education/" target="_blank" rel="noopener">Education</a></li>
+        <li><a href="https://staging.things-unimagined.pages.dev/research/" target="_blank" rel="noopener">Research</a></li>
+        <li><a href="https://staging.things-unimagined.pages.dev/collaborate/" target="_blank" rel="noopener">Collaborate</a></li>
+        <li><a href="https://staging.things-unimagined.pages.dev/about/" target="_blank" rel="noopener">About</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="dock" role="group" aria-label="Viewing options">
+    <button id="discovery-toggle" class="dock-btn magnetic" type="button" aria-expanded="false" aria-controls="discovery-drawer" data-verb="Ask"><span class="dock-dot" aria-hidden="true"></span>Discover</button>
+    <button id="calm-btn" class="dock-btn magnetic" type="button" aria-pressed="false" data-verb="Toggle"><span class="dock-dot" aria-hidden="true"></span>Calm</button>
+    <button id="sound-btn" class="dock-btn magnetic" type="button" aria-pressed="false" data-verb="Toggle"><span class="dock-dot" aria-hidden="true"></span>Sound</button>
+    <button id="share-btn" class="dock-btn magnetic" type="button" data-verb="Copy link">Share</button>
+    <div id="gpu-badge" class="gpu-badge" title="Active graphics pipeline" data-state="poster">
+      <span class="gpu-dot" aria-hidden="true"></span>
+      <span id="gpu-badge-text">INIT GPU...</span>
+    </div>
+  </div>
+  <p id="m-live" class="m-vh" aria-live="polite"></p>
+  <main id="main">
+    <section class="act act-scale" id="scale" aria-labelledby="h-title" style="--len:11" data-realm="vessel">
+      <div class="act-stage" data-verb="Scroll">
+        <div class="poster empty" aria-hidden="true"><img alt="" width="800" height="500" decoding="async" /></div>
+        <div class="scrim" aria-hidden="true"></div>
+
+        <div class="phase invite" data-phase="invite">
+          <h1 id="h-title" class="visually-hidden">Things Unimagined</h1>
+          <p class="act-kicker"><span>An interactive museum of extraordinary ideas</span><span class="m-ap tagline">Beyond the imaginable.</span></p>
+          <h2 class="act-title" style="--n:9"><span class="w" style="--i:0">Between</span> <span class="w" style="--i:1">the</span> <span class="w" style="--i:2">infinitesimal</span> <span class="w" style="--i:3">and</span> <span class="w" style="--i:4">the</span> <span class="w" style="--i:5">unimaginable,</span> <span class="w" style="--i:6">there</span> <span class="w" style="--i:7">is</span> <span class="w" style="--i:8">you.</span></h2>
+          <p class="act-lede">The first exhibit is this page. Scrolling changes one thing: the size of what you are looking at, from the smallest length physics can name to the edge of everything anyone can see. Fifty-two stops on the way, each labelled with how we know it.</p>
+          <p class="act-cue js-only" data-hint-touch="Swipe up to begin">Scroll, or press Space, to begin</p>
+        </div>
+
+        <div class="phase predict" data-phase="predict">
+          <p class="act-step"><span class="turn-dot" aria-hidden="true"></span>Prediction · your turn</p>
+          <h3 class="act-h">First, a guess</h3>
+          <p class="reveal-words predict" style="--n:40"><span class="w" style="--i:0">The</span> <span class="w" style="--i:1">smallest</span> <span class="w" style="--i:2">length</span> <span class="w" style="--i:3">physics</span> <span class="w" style="--i:4">can</span> <span class="w" style="--i:5">name</span> <span class="w" style="--i:6">is</span> <span class="w" style="--i:7">the</span> <span class="w" style="--i:8">Planck</span> <span class="w" style="--i:9">length,</span> <span class="w" style="--i:10">about</span> <span class="w" style="--i:11">10⁻³⁵</span> <span class="w" style="--i:12">m.</span> <span class="w" style="--i:13">The</span> <span class="w" style="--i:14">largest</span> <span class="w" style="--i:15">thing</span> <span class="w" style="--i:16">anyone</span> <span class="w" style="--i:17">can</span> <span class="w" style="--i:18">see</span> <span class="w" style="--i:19">is</span> <span class="w" style="--i:20">the</span> <span class="w" style="--i:21">observable</span> <span class="w" style="--i:22">universe,</span> <span class="w" style="--i:23">about</span> <span class="w" style="--i:24">10²⁷</span> <span class="w" style="--i:25">m.</span> <span class="w" style="--i:26">On</span> <span class="w" style="--i:27">a</span> <span class="w" style="--i:28">ruler</span> <span class="w" style="--i:29">where</span> <span class="w" style="--i:30">every</span> <span class="w" style="--i:31">step</span> <span class="w" style="--i:32">multiplies</span> <span class="w" style="--i:33">by</span> <span class="w" style="--i:34">ten,</span> <span class="w" style="--i:35">where</span> <span class="w" style="--i:36">does</span> <span class="w" style="--i:37">a</span> <span class="w" style="--i:38">person</span> <span class="w" style="--i:39">stand?</span></p>
+          <div class="guess js-only">
+            <label for="guess">Place your mark for a person</label>
+            <output id="guess-out" for="guess"><span class="g-cta">Drag the mark <span class="g-arrows" aria-hidden="true">↔</span></span></output>
+            <p class="g-words" aria-hidden="true">Anywhere from the smallest length to the edge of everything.</p>
+            <div class="guess-track">
+              <span class="g-ticks" aria-hidden="true"></span>
+              <span class="g-ghost" aria-hidden="true"><span>‹</span><span>›</span></span>
+              <input id="guess" type="range" min="-35" max="27" step="0.5" value="-4" data-verb="Place your mark" />
+              <span class="guess-ends" aria-hidden="true"><span>10⁻³⁵ m · smallest</span><span>largest · 10²⁷ m</span></span>
+            </div>
+            <p class="g-done" aria-hidden="true">Your mark is set. Keep scrolling <span>↓</span></p>
+          </div>
+          <p class="act-note js-only">Drag the mark, or focus it and use the arrow keys.</p>
+        </div>
+
+        <div class="phase travel" data-phase="travel">
+          <p class="act-step">Intervention · <span class="js-only">scroll is the scale</span></p>
+          <p class="ro-nudge js-only"><button class="guess-nudge" type="button">You haven't placed your mark · place it ↑</button></p>
+          <p class="ro-size js-only"><span class="ro-pow">10⁰</span><span class="ro-unit"> m</span></p>
+          <p class="ro-toward js-only" aria-hidden="true"></p>
+          <p class="ro-name js-only">You · The Warm Vessel</p>
+          <p class="ro-meta js-only"><span class="ro-sizetext">10⁰ m</span><span class="ro-chip" data-cls="realm">A realm of FROM WITHIN</span></p>
+          <p class="ro-line js-only">You are here. About 1.7 m: the only size on this scale that you know from the inside.</p>
+          <p class="ro-vs js-only">About your size.</p>
+          <p class="ro-zeros js-only" aria-hidden="true">1 : 1</p>
+          <p class="ro-light js-only"></p>
+          <p class="ro-actions js-only"><a class="ro-link m-link" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/vessel/">Open The Warm Vessel in FROM WITHIN →</a></p>
+          <p class="ro-lens js-only"><button class="lens-btn magnetic" type="button" aria-pressed="false">Look ten times closer</button><span class="ro-hint" data-hint-touch="Or touch and hold the scene.">Or press and hold anywhere on the scene.</span></p>
+        </div>
+
+        <div class="phase answer" data-phase="answer">
+          <p class="act-step">Consequence</p>
+          <h3 class="act-h">You are a little past the middle</h3>
+          <p>About 35 powers of ten lie below a person and 27 above, out of 62 from the Planck length to the observable universe. Equal steps on this ruler are equal ratios. Below about 10⁻¹⁹ m no experiment has yet seen anything; only limits and theories reach there. Everywhere else, every structure is a point inside the next.</p>
+          <p id="answer-guess" class="answer-guess js-only" aria-live="polite"></p>
+          <p class="act-links"><a class="m-link magnetic" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/">Walk all nineteen realms in FROM WITHIN →</a><a class="m-link magnetic" id="p10-link" href="https://staging.things-unimagined.pages.dev/experiments/powers-of-ten/?a=vessel&amp;b=universe">Compare yourself with any realm in Powers of Ten →</a></p>
+        </div>
+
+        <div class="ruler" role="group" aria-label="The ruler of sixty-two powers of ten">
+          <div class="ruler-marks" aria-hidden="true"><span style="--x:6.03%"></span><span style="--x:14.43%"></span><span style="--x:19.44%"></span><span style="--x:21.43%"></span><span style="--x:26.19%"></span><span style="--x:34.41%"></span><span style="--x:37.43%"></span><span style="--x:42.06%"></span><span style="--x:44.29%"></span><span style="--x:45.24%"></span><span style="--x:47.30%"></span><span style="--x:49.76%"></span><span style="--x:52.06%"></span><span style="--x:53.46%"></span><span style="--x:55.21%"></span><span style="--x:58.57%"></span><span style="--x:59.40%"></span><span style="--x:60.35%"></span><span style="--x:62.62%"></span><span style="--x:63.22%"></span><span style="--x:65.40%"></span><span style="--x:66.73%"></span><span style="--x:69.30%"></span><span style="--x:70.46%"></span><span style="--x:70.86%"></span><span style="--x:74.57%"></span><span style="--x:77.87%"></span><span style="--x:81.71%"></span><span style="--x:85.16%"></span><span style="--x:88.86%"></span><span style="--x:91.87%"></span><span style="--x:93.30%"></span><span style="--x:97.59%"></span></div>
+          <ol class="ruler-ticks" aria-label="The nineteen realms of FROM WITHIN, from smallest to largest"><li style="--x:1.13%"><a class="tick" data-e="-34.79" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/planck/"><span class="tick-label">Spacetime Foam · 10⁻³⁵ m</span></a></li><li style="--x:28.40%"><a class="tick" data-e="-17.61" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/neutrino/"><span class="tick-label">The Neutrino Wind · 10⁻¹⁸ m</span></a></li><li style="--x:32.90%"><a class="tick" data-e="-14.77" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/quarks/"><span class="tick-label">Quarks &amp; Gluon Fire · 10⁻¹⁵ m</span></a></li><li style="--x:41.06%"><a class="tick" data-e="-9.63" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/electron/"><span class="tick-label">The Electron Cloud · 10⁻¹⁰ m</span></a></li><li style="--x:42.54%"><a class="tick" data-e="-8.7" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/helix/"><span class="tick-label">The Living Helix · 10⁻⁹ m</span></a></li><li style="--x:43.33%"><a class="tick" data-e="-8.2" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/machinery/"><span class="tick-label">Molecular Machinery · 10⁻⁸ m</span></a></li><li style="--x:48.24%"><a class="tick" data-e="-5.11" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/cell/"><span class="tick-label">The Living Cell · 10⁻⁵ m</span></a></li><li style="--x:51.11%"><a class="tick" data-e="-3.3" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/neural/"><span class="tick-label">The Neural Web · 10⁻³ m</span></a></li><li style="--x:56.71%" class="you"><a class="tick" data-e="0.23" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/vessel/"><span class="tick-label">You · The Warm Vessel · 10⁰ m</span></a></li><li style="--x:67.63%"><a class="tick" data-e="7.11" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/horizon/"><span class="tick-label">The Pale Horizon · 10⁷ m</span></a></li><li style="--x:76.90%"><a class="tick" data-e="12.95" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/solar/"><span class="tick-label">The Solar System · 10¹³ m</span></a></li><li style="--x:82.49%"><a class="tick" data-e="16.47" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/oort/"><span class="tick-label">The Oort Cloud · 10¹⁶ m</span></a></li><li style="--x:83.90%"><a class="tick" data-e="17.36" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/nursery/"><span class="tick-label">The Nebular Nursery · 10¹⁷ m</span></a></li><li style="--x:87.29%"><a class="tick" data-e="19.49" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/neighborhood/"><span class="tick-label">The Stellar Neighborhood · 10¹⁹ m</span></a></li><li style="--x:89.63%"><a class="tick" data-e="20.97" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/milkyway/"><span class="tick-label">The Milky Way · 10²¹ m</span></a></li><li style="--x:92.79%"><a class="tick" data-e="22.96" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/localgroup/"><span class="tick-label">The Local Group · 10²³ m</span></a></li><li style="--x:95.56%"><a class="tick" data-e="24.7" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/laniakea/"><span class="tick-label">Laniakea Supercluster · 10²⁵ m</span></a></li><li style="--x:96.25%"><a class="tick" data-e="25.14" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/cosmicweb/"><span class="tick-label">The Cosmic Web · 10²⁵ m</span></a></li><li style="--x:99.13%"><a class="tick" data-e="26.95" data-verb="Go there" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/universe/"><span class="tick-label">The Observable Universe · 10²⁷ m</span></a></li></ol>
+          <div class="ruler-desert" style="left:1.13%;width:24.59%" aria-hidden="true"><span>beyond experiment</span></div>
+          <span class="mark mark-guess" aria-hidden="true"><span>Your mark</span></span>
+          <span class="mark mark-you" aria-hidden="true" style="--x:56.71%"><span>You</span></span>
+          <span class="mark mark-now" aria-hidden="true"></span>
+          <div class="ruler-input js-only"><label class="m-vh" for="scale-e">Scale of view</label><input id="scale-e" type="range" min="-34.79" max="26.95" step="0.01" value="0.23" data-verb="Drag to travel" /></div>
+          <div class="ruler-axis" aria-hidden="true"><span>10⁻³⁵ m</span><span>10⁻¹⁹ m</span><span>10⁻³ m</span><span>10¹³ m</span><span>10²⁷ m</span></div>
+        </div>
+      </div>
+    </section>
+    <p class="act-after"><a class="m-link" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/">Visit FROM WITHIN in full →</a><a class="m-link" href="https://staging.things-unimagined.pages.dev/atlas/">Read its realms in the Scientific Atlas →</a></p>
+    <section class="deck" id="discoveries" aria-labelledby="disc-title">
+      <div class="deck-stage">
+        <canvas class="deck-vortex" aria-hidden="true"></canvas>
+        <header class="deck-head">
+          <p class="m-kicker">Extraordinary discoveries</p>
+          <h2 id="disc-title" class="m-ap">Five things that are true</h2>
+          <p class="deck-intro">Each is taken from the exhibition’s sourced text and says what kind of knowledge it is. Open it in the exhibition, or read the evidence first. <span class="js-only">Each card is also an experiment: try it.</span></p>
+          <p class="deck-count js-only" aria-hidden="true"><span class="deck-now">01</span> / 05</p>
+          <p class="deck-vx js-only">Behind the cards: a live particle sculpture stirred by your scroll.</p>
+          <div class="sculpture-bar js-only" role="group" aria-label="Background sculpture mode">
+            <span class="sculpture-lbl">Field</span>
+            <button class="sculpture-btn" type="button" data-sculpture="vortex" aria-pressed="true">Vortex</button>
+            <button class="sculpture-btn" type="button" data-sculpture="wormhole" aria-pressed="false">Wormhole</button>
+            <button class="sculpture-btn" type="button" data-sculpture="helix" aria-pressed="false">Double Helix</button>
+          </div>
+        </header>
+        <ol class="deck-track">
+        <li class="card" data-exp="oxygen" style="--i:0;--c1:255,150,90;--c2:255,96,140;--c3:255,220,150">
+          <article class="card-in" aria-labelledby="card-h-0">
+            <div class="face front">
+              <div class="card-plate" data-verb="Drag to follow">
+                <img class="card-img" src="./assets/plates/nursery.webp" alt="Billowing clouds of pink, violet and blue gas with a brighter region near the centre: a procedural star-forming nebula coloured by emission lines." width="800" height="500" loading="lazy" decoding="async" />
+                <div class="card-exp"><svg class="ox-svg" viewBox="0 0 160 100" aria-hidden="true"><path class="ox-path" d="M14 76 C 34 30, 52 24, 64 46 S 94 82, 104 58 S 130 18, 146 30"/><path class="ox-done" d="M14 76 C 34 30, 52 24, 64 46 S 94 82, 104 58 S 130 18, 146 30"/><g class="ox-nodes"></g><circle class="ox-atom" r="3.2" cx="14" cy="76"/></svg></div>
+                <span class="card-sheen" aria-hidden="true"></span>
+                <span class="card-num" aria-hidden="true">01</span>
+                <span class="card-chip m-class">Established science</span>
+              </div>
+              <div class="card-body">
+                <h3 id="card-h-0" class="m-ap">The stellar origins of oxygen</h3>
+                <p class="d-scale">A thread through six realms, from the Milky Way to hemoglobin</p>
+                <div class="card-ctl js-only"><label class="c-label" for="ox-range">Follow one oxygen atom</label><input id="ox-range" type="range" min="0" max="5" step="1" value="0" /><output class="c-out" for="ox-range" aria-live="polite"></output></div>
+                <button class="card-flip js-only" type="button" data-verb="Turn over"><span>The evidence</span><span class="flip-ico" aria-hidden="true">↻</span></button>
+              </div>
+            </div>
+            <div class="face back">
+              <img class="back-img" src="./assets/plates/nursery.webp" alt="" width="800" height="500" loading="lazy" decoding="async" aria-hidden="true" />
+              <div class="back-body">
+                <p class="card-meta"><span class="card-n">01</span><span class="m-class">Established science</span></p>
+                <p class="back-title m-ap" aria-hidden="true">The stellar origins of oxygen</p>
+                <p class="d-text">Made in massive stars, scattered by their explosions, released into Earth's air by photosynthesis, carried to every cell by iron. The chain is established science; the path of any one oxygen atom is not known.</p>
+                <p class="d-links"><a class="m-link" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/?thread=oxygen&amp;stop=0">Follow the oxygen thread →</a><a class="m-link" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/threads/oxygen/">Read the evidence →</a></p>
+                <p class="card-cap">The Nebular Nursery, FROM WITHIN. Plate captured from the exhibition (WebGPU, software graphics adapter).</p>
+                <button class="card-flip back-btn js-only" type="button" data-verb="Turn back"><span>Back to the experiment</span><span class="flip-ico" aria-hidden="true">↺</span></button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="card" data-exp="electron" style="--i:1;--c1:90,200,255;--c2:150,110,255;--c3:210,240,255">
+          <article class="card-in" aria-labelledby="card-h-1">
+            <div class="face front">
+              <div class="card-plate" data-verb="Hold to measure">
+                <img class="card-img" src="./assets/plates/electron.webp" alt="A glowing blue cloud with a ring of brighter lobes around a central point and faint outer shells: a hydrogen electron probability density computed from its wavefunction." width="800" height="500" loading="lazy" decoding="async" />
+                <div class="card-exp"><canvas class="el-canvas" aria-hidden="true"></canvas></div>
+                <span class="card-sheen" aria-hidden="true"></span>
+                <span class="card-num" aria-hidden="true">02</span>
+                <span class="card-chip m-class">Computation</span>
+              </div>
+              <div class="card-body">
+                <h3 id="card-h-1" class="m-ap">The mathematical shape of an electron</h3>
+                <p class="d-scale">Hydrogen atom: 81% of the ground-state electron probability lies within a sphere about 0.23 nm across (radius 2.2 Bohr radii)</p>
+                <div class="card-ctl js-only"><p class="c-row"><button class="c-btn el-measure" type="button">Measure 100 times</button><button class="c-btn quiet el-clear" type="button">Clear</button></p><output class="c-out" aria-live="polite">No measurements yet. Each one finds the electron somewhere.</output></div>
+                <button class="card-flip js-only" type="button" data-verb="Turn over"><span>The evidence</span><span class="flip-ico" aria-hidden="true">↻</span></button>
+              </div>
+            </div>
+            <div class="face back">
+              <img class="back-img" src="./assets/plates/electron.webp" alt="" width="800" height="500" loading="lazy" decoding="async" aria-hidden="true" />
+              <div class="back-body">
+                <p class="card-meta"><span class="card-n">02</span><span class="m-class">Computation</span></p>
+                <p class="back-title m-ap" aria-hidden="true">The mathematical shape of an electron</p>
+                <p class="d-text">The glow is the probability density |ψ|² from the exact solution of the Schrödinger equation for hydrogen. Each point is one possible outcome of measuring where the electron is.</p>
+                <p class="d-links"><a class="m-link" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/?realm=electron">Open the Electron Cloud →</a><a class="m-link" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/electron/">Read the evidence →</a><a class="m-link" href="https://staging.things-unimagined.pages.dev/experiments/electron-cloud/">Try the experiment →</a></p>
+                <p class="card-cap">The Electron Cloud, FROM WITHIN. Plate captured from the exhibition (WebGPU, software graphics adapter).</p>
+                <button class="card-flip back-btn js-only" type="button" data-verb="Turn back"><span>Back to the experiment</span><span class="flip-ico" aria-hidden="true">↺</span></button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="card" data-exp="similarity" style="--i:2;--c1:150,240,120;--c2:80,190,255;--c3:220,255,180">
+          <article class="card-in" aria-labelledby="card-h-2">
+            <div class="face front">
+              <div class="card-plate" data-verb="Drag to compare">
+                <img class="card-img" src="./assets/plates/neural.webp" alt="A tangled web of glowing white and blue branches with bright knots where they meet: a procedural model of cortical neurons and their dendrites." width="800" height="500" loading="lazy" decoding="async" />
+                <div class="card-exp"><div class="sim-b"><img src="./assets/plates/cosmicweb.webp" alt="" width="800" height="500" loading="lazy" decoding="async" /></div><span class="sim-line" aria-hidden="true"></span><span class="sim-tag a" aria-hidden="true">Neurons · 10⁻³ m</span><span class="sim-tag b" aria-hidden="true">Cosmic web · 10²⁵ m</span></div>
+                <span class="card-sheen" aria-hidden="true"></span>
+                <span class="card-num" aria-hidden="true">03</span>
+                <span class="card-chip m-class">Active research</span>
+              </div>
+              <div class="card-body">
+                <h3 id="card-h-2" class="m-ap">Why neurons resemble the cosmic web</h3>
+                <p class="d-scale">About 30 orders of magnitude apart</p>
+                <div class="card-ctl js-only"><label class="c-label" for="sim-range">Slide between neurons and the cosmic web</label><input id="sim-range" type="range" min="0" max="100" step="1" value="50" /><output class="c-out" for="sim-range">Neurons on the left, the cosmic web on the right.</output></div>
+                <button class="card-flip js-only" type="button" data-verb="Turn over"><span>The evidence</span><span class="flip-ico" aria-hidden="true">↻</span></button>
+              </div>
+            </div>
+            <div class="face back">
+              <img class="back-img" src="./assets/plates/neural.webp" alt="" width="800" height="500" loading="lazy" decoding="async" aria-hidden="true" />
+              <div class="back-body">
+                <p class="card-meta"><span class="card-n">03</span><span class="m-class">Active research</span></p>
+                <p class="back-title m-ap" aria-hidden="true">Why neurons resemble the cosmic web</p>
+                <p class="d-text">Neurons form branching webs. Their wiring is grown by cells following chemical signals. The cosmic web looks strikingly similar. A 2020 study (Vazza &amp; Feletti) found some network statistics in common, but it is built by gravity acting on dark matter over billions of years. Similar appearance does not mean the same mechanism.</p>
+                <p class="d-links"><a class="m-link" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/?thread=similarity&amp;stop=0">Compare them →</a><a class="m-link" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/threads/similarity/">Read the evidence →</a></p>
+                <p class="card-cap">The Neural Web, FROM WITHIN. Plate captured from the exhibition (WebGPU, software graphics adapter).</p>
+                <button class="card-flip back-btn js-only" type="button" data-verb="Turn back"><span>Back to the experiment</span><span class="flip-ico" aria-hidden="true">↺</span></button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="card" data-exp="universe" style="--i:3;--c1:170,120,255;--c2:255,110,200;--c3:255,210,130">
+          <article class="card-in" aria-labelledby="card-h-3">
+            <div class="face front">
+              <div class="card-plate" data-verb="Tap to place an observer">
+                <img class="card-img" src="./assets/plates/universe.webp" alt="A cloud-like web of pale filaments filling the frame, with dark gaps between: the cosmic web drawn inside the observable universe." width="800" height="500" loading="lazy" decoding="async" />
+                <div class="card-exp"><svg class="un-svg" aria-hidden="true"></svg></div>
+                <span class="card-sheen" aria-hidden="true"></span>
+                <span class="card-num" aria-hidden="true">04</span>
+                <span class="card-chip m-class">Computation</span>
+              </div>
+              <div class="card-body">
+                <h3 id="card-h-3" class="m-ap">The size of everything we can see</h3>
+                <p class="d-scale">about 93 billion light-years (10²⁷ m)</p>
+                <div class="card-ctl js-only"><p class="c-row"><button class="c-btn un-move" type="button">Place an observer somewhere else</button></p><output class="c-out" aria-live="polite">Tap anywhere on the picture to stand there.</output></div>
+                <button class="card-flip js-only" type="button" data-verb="Turn over"><span>The evidence</span><span class="flip-ico" aria-hidden="true">↻</span></button>
+              </div>
+            </div>
+            <div class="face back">
+              <img class="back-img" src="./assets/plates/universe.webp" alt="" width="800" height="500" loading="lazy" decoding="async" aria-hidden="true" />
+              <div class="back-body">
+                <p class="card-meta"><span class="card-n">04</span><span class="m-class">Computation</span></p>
+                <p class="back-title m-ap" aria-hidden="true">The size of everything we can see</p>
+                <p class="d-text">About 93 billion light-years (8.8 × 10²⁶ m) across, today. Every observer is at the centre of their own observable universe. That is a property of seeing, not a special place.</p>
+                <p class="d-links"><a class="m-link" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/?realm=universe">Open the Observable Universe →</a><a class="m-link" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/universe/">Read the evidence →</a><a class="m-link" href="https://staging.things-unimagined.pages.dev/experiments/powers-of-ten/?a=vessel&amp;b=universe">Compare it with yourself →</a></p>
+                <p class="card-cap">The Observable Universe, FROM WITHIN. Plate captured from the exhibition (WebGPU, software graphics adapter).</p>
+                <button class="card-flip back-btn js-only" type="button" data-verb="Turn back"><span>Back to the experiment</span><span class="flip-ico" aria-hidden="true">↺</span></button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="card" data-exp="machinery" style="--i:4;--c1:255,90,96;--c2:255,170,80;--c3:255,214,204">
+          <article class="card-in" aria-labelledby="card-h-4">
+            <div class="face front">
+              <div class="card-plate" data-verb="Tap an iron">
+                <img class="card-img" src="./assets/plates/machinery.webp" alt="A loose cluster of thousands of pale points in a blue haze, with four warm points inside: the measured atoms of hemoglobin, PDB 4HHB, and its four iron atoms." width="800" height="500" loading="lazy" decoding="async" />
+                <div class="card-exp"><div class="hb"><svg class="hb-svg" viewBox="0 0 160 100" aria-hidden="true"></svg></div></div>
+                <span class="card-sheen" aria-hidden="true"></span>
+                <span class="card-num" aria-hidden="true">05</span>
+                <span class="card-chip m-class">Observation or measurement</span>
+              </div>
+              <div class="card-body">
+                <h3 id="card-h-4" class="m-ap">Four iron atoms in every hemoglobin</h3>
+                <p class="d-scale">Hemoglobin molecule, about 6.4 nm across; 4,556 measured atoms (PDB 4HHB)</p>
+                <div class="card-ctl js-only"><p class="c-row hb-hemes" role="group" aria-label="The four hemes"></p><p class="c-row"><button class="c-btn hb-ox" type="button" aria-pressed="false">Oxidise the iron to Fe³⁺</button></p><output class="c-out" aria-live="polite"></output></div>
+                <button class="card-flip js-only" type="button" data-verb="Turn over"><span>The evidence</span><span class="flip-ico" aria-hidden="true">↻</span></button>
+              </div>
+            </div>
+            <div class="face back">
+              <img class="back-img" src="./assets/plates/machinery.webp" alt="" width="800" height="500" loading="lazy" decoding="async" aria-hidden="true" />
+              <div class="back-body">
+                <p class="card-meta"><span class="card-n">05</span><span class="m-class">Observation or measurement</span></p>
+                <p class="back-title m-ap" aria-hidden="true">Four iron atoms in every hemoglobin</p>
+                <p class="d-text">Every atom here sits where X-ray crystallography measured it. This is the molecule that carries oxygen in your blood. Hemoglobin is made of four protein chains (two alpha, two beta). Each holds a heme group whose iron atom, in the ferrous (Fe²⁺) state, can bind one oxygen molecule. Oxidised to Fe³⁺ (methemoglobin), it cannot.</p>
+                <p class="d-links"><a class="m-link" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/?realm=machinery">Open Molecular Machinery →</a><a class="m-link" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/machinery/">Read the evidence →</a></p>
+                <p class="card-cap">Molecular Machinery, FROM WITHIN. Plate captured from the exhibition (WebGPU, software graphics adapter).</p>
+                <button class="card-flip back-btn js-only" type="button" data-verb="Turn back"><span>Back to the experiment</span><span class="flip-ico" aria-hidden="true">↺</span></button>
+              </div>
+            </div>
+          </article>
+        </li>
+        </ol>
+      </div>
+    </section>
+    <section class="everything" aria-labelledby="ev-title">
+      <details>
+        <summary><h2 id="ev-title">Every stop on the scale</h2><span>52 structures, smallest first, each with how we know it</span></summary>
+        <ol class="ev-list"><li><span class="ev-size">10⁻³⁵ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/planck/">Spacetime Foam</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">The Planck length: the scale at which physicists expect space and time to stop behaving smoothly.</span></li><li><span class="ev-size">about 10⁻³² m</span><span class="ev-name">Where the forces may unite</span><span class="ev-cls">Theory</span><span class="ev-line">Grand unified theories predict that the strong, weak and electromagnetic forces merge into one force at about this distance. No experiment reaches it.</span></li><li><span class="ev-size">about 4 × 10⁻²⁷ m</span><span class="ev-name">The most energetic particle ever detected</span><span class="ev-cls">Computed from a measurement</span><span class="ev-line">A cosmic ray caught over Utah in 1991 carried 3.2 × 10²⁰ electronvolts, the energy of a well-thrown baseball. This is its wavelength.</span></li><li><span class="ev-size">about 6 × 10⁻²⁴ m</span><span class="ev-name">The most energetic neutrino ever recorded</span><span class="ev-cls">Computed from a measurement</span><span class="ev-line">Seen in 2023 by a detector on the floor of the Mediterranean Sea, with about 220 PeV of energy. This is its wavelength.</span></li><li><span class="ev-size">smaller than about 10⁻²² m</span><span class="ev-name">The electron, if it has a size</span><span class="ev-cls">Measurement limit</span><span class="ev-line">Every experiment so far finds the electron to be a point. If it has a size at all, it is smaller than this.</span></li><li><span class="ev-size">about 10⁻¹⁹ m</span><span class="ev-name">The finest distance ever resolved</span><span class="ev-cls">Measured</span><span class="ev-line">The Large Hadron Collider resolves distances near this. Quarks and electrons still look like points here.</span></li><li><span class="ev-size">10⁻¹⁸ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/neutrino/">The Neutrino Wind</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">Neutrinos stream through your body by the trillions every second, almost never touching anything.</span></li><li><span class="ev-size">10⁻¹⁵ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/quarks/">Quarks &amp; Gluon Fire</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">Inside every proton and neutron: three quarks held by gluons, carriers of the strongest force known.</span></li><li><span class="ev-size">about 1.5 × 10⁻¹⁴ m</span><span class="ev-name">A uranium nucleus</span><span class="ev-cls">Measured</span><span class="ev-line">92 protons and 146 neutrons in one ball, about twenty thousand times narrower than the atom around it, yet holding nearly all its mass.</span></li><li><span class="ev-size">about 10⁻¹² m</span><span class="ev-name">The innermost electrons of uranium</span><span class="ev-cls">Computed</span><span class="ev-line">Pulled in by 92 protons, uranium's two innermost electrons stay within about a hundredth of the width of a hydrogen atom.</span></li><li><span class="ev-size">10⁻¹⁰ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/electron/">The Electron Cloud</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">Hydrogen's electron, drawn as the probability of where a measurement would find it.</span></li><li><span class="ev-size">about 1 nm</span><span class="ev-name">A buckyball</span><span class="ev-cls">Measured</span><span class="ev-line">Sixty carbon atoms in the pattern of a football, discovered in 1985.</span></li><li><span class="ev-size">10⁻⁹ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/helix/">The Living Helix</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">DNA: two strands about 2 nm wide, carrying the instructions for building you.</span></li><li><span class="ev-size">10⁻⁸ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/machinery/">Molecular Machinery</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">Hemoglobin: four protein chains and four iron atoms, carrying oxygen through your blood.</span></li><li><span class="ev-size">about 25 nm</span><span class="ev-name">A ribosome</span><span class="ev-cls">Measured</span><span class="ev-line">The machine that builds every protein in your body, reading genetic instructions three letters at a time.</span></li><li><span class="ev-size">about 0.1 µm</span><span class="ev-name">SARS-CoV-2</span><span class="ev-cls">Measured</span><span class="ev-line">The virus behind COVID-19, crown of spike proteins included.</span></li><li><span class="ev-size">about 2 µm long</span><span class="ev-name">An E. coli bacterium</span><span class="ev-cls">Measured</span><span class="ev-line">One of the trillions of bacteria living in your gut.</span></li><li><span class="ev-size">10⁻⁵ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/cell/">The Living Cell</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">A living cell, about 8 µm across: the smallest thing that is alive.</span></li><li><span class="ev-size">about 0.07 mm</span><span class="ev-name">The width of a human hair</span><span class="ev-cls">Measured</span><span class="ev-line">Several of the cells in your body would fit across it side by side.</span></li><li><span class="ev-size">10⁻³ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/neural/">The Neural Web</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">Neurons and their branches. Your brain holds about 86 billion of them.</span></li><li><span class="ev-size">about 2 mm</span><span class="ev-name">A snow crystal</span><span class="ev-cls">Measured</span><span class="ev-line">Six arms grown from one seed of ice. Each arm grows in the same air, so each matches the others.</span></li><li><span class="ev-size">about 1.5 cm</span><span class="ev-name">A honeybee</span><span class="ev-cls">Measured</span><span class="ev-line">A worker visits hundreds of flowers on a single day of foraging.</span></li><li><span class="ev-size">about 19 cm</span><span class="ev-name">Your hand</span><span class="ev-cls">Measured</span><span class="ev-line">Wrist to fingertip. Everything on this scale was measured by hands like it.</span></li><li><span class="ev-size">10⁰ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/vessel/">You · The Warm Vessel</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">You are here. About 1.7 m: the only size on this scale that you know from the inside.</span></li><li><span class="ev-size">about 25 m, up to 30 m</span><span class="ev-name">A blue whale</span><span class="ev-cls">Measured</span><span class="ev-line">The largest animal alive today. Its calls can carry for hundreds of kilometres underwater.</span></li><li><span class="ev-size">about 84 m tall</span><span class="ev-name">General Sherman, a giant sequoia</span><span class="ev-cls">Measured</span><span class="ev-line">The largest living tree by volume, growing for more than two thousand years.</span></li><li><span class="ev-size">330 m</span><span class="ev-name">The Eiffel Tower</span><span class="ev-cls">Measured</span><span class="ev-line">Iron lattice, 1889. It grows about 15 cm taller on a hot summer day.</span></li><li><span class="ev-size">8,849 m above sea level</span><span class="ev-name">Mount Everest</span><span class="ev-cls">Measured</span><span class="ev-line">The highest point on Earth, surveyed again in 2020.</span></li><li><span class="ev-size">about 22 km long</span><span class="ev-name">Manhattan</span><span class="ev-cls">Measured</span><span class="ev-line">An island city of streets laid out on a grid in 1811.</span></li><li><span class="ev-size">typically about 500 km across</span><span class="ev-name">A hurricane</span><span class="ev-cls">Measured</span><span class="ev-line">A spiral of cloud wound up by Earth's rotation, with a calm eye at its centre.</span></li><li><span class="ev-size">3,474 km across</span><span class="ev-name">The Moon</span><span class="ev-cls">Measured</span><span class="ev-line">Twelve people have walked on it.</span></li><li><span class="ev-size">10⁷ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/horizon/">The Pale Horizon</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">Earth, 12,742 km across. Everyone you have ever known lives on it.</span></li><li><span class="ev-size">about 143,000 km across</span><span class="ev-name">Jupiter</span><span class="ev-cls">Measured</span><span class="ev-line">Eleven Earths would fit side by side across it.</span></li><li><span class="ev-size">384,400 km from Earth</span><span class="ev-name">The Moon's orbit</span><span class="ev-cls">Measured</span><span class="ev-line">The farthest any person has travelled. Light from the Moon reaches Earth in 1.3 seconds.</span></li><li><span class="ev-size">1.39 million km across</span><span class="ev-name">The Sun</span><span class="ev-cls">Measured</span><span class="ev-line">A hundred and nine Earths would span it.</span></li><li><span class="ev-size">about 300 million km across</span><span class="ev-name">Earth's orbit</span><span class="ev-cls">Measured</span><span class="ev-line">Sunlight takes 8 minutes 20 seconds to reach you. You travel around it once a year.</span></li><li><span class="ev-size">10¹³ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/solar/">The Solar System</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">The planets out to Neptune, about 9 billion km across.</span></li><li><span class="ev-size">about 120 AU to its edge</span><span class="ev-name">The heliosphere</span><span class="ev-cls">Measured</span><span class="ev-line">The bubble blown by the Sun's wind. Voyager 1 crossed its edge in 2012.</span></li><li><span class="ev-size">9.46 trillion km</span><span class="ev-name">One light-year</span><span class="ev-cls">Established</span><span class="ev-line">The distance light travels in a year. The nearest star is 4.2 of them away.</span></li><li><span class="ev-size">10¹⁶ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/oort/">The Oort Cloud</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">A vast shell of icy bodies thought to surround the Sun. It has never been seen directly.</span></li><li><span class="ev-size">10¹⁷ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/nursery/">The Nebular Nursery</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">Clouds of gas and dust where new stars are forming now.</span></li><li><span class="ev-size">about 150 light-years across</span><span class="ev-name">Omega Centauri</span><span class="ev-cls">Measured</span><span class="ev-line">About ten million stars in one ball, older than the Sun.</span></li><li><span class="ev-size">10¹⁹ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/neighborhood/">The Stellar Neighborhood</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">The stars around the Sun, out to a few thousand light-years.</span></li><li><span class="ev-size">about 32,000 light-years across</span><span class="ev-name">The Large Magellanic Cloud</span><span class="ev-cls">Measured</span><span class="ev-line">A small galaxy orbiting ours, visible to the naked eye from the southern hemisphere.</span></li><li><span class="ev-size">10²¹ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/milkyway/">The Milky Way</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">Our galaxy: a few hundred billion stars, about 100,000 light-years across.</span></li><li><span class="ev-size">2.5 million light-years away</span><span class="ev-name">Andromeda, and the distance to it</span><span class="ev-cls">Measured</span><span class="ev-line">The most distant thing you can see without a telescope. The light reaching you tonight left before our species existed.</span></li><li><span class="ev-size">10²³ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/localgroup/">The Local Group</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">The Milky Way, Andromeda and dozens of smaller galaxies, bound together by gravity.</span></li><li><span class="ev-size">about 20 million light-years across</span><span class="ev-name">The Coma Cluster</span><span class="ev-cls">Measured</span><span class="ev-line">More than a thousand galaxies held together by gravity, most of it dark matter.</span></li><li><span class="ev-size">10²⁵ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/laniakea/">Laniakea Supercluster</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">About 100,000 galaxies flowing toward a common centre. Its name is Hawaiian for 'immeasurable heaven'.</span></li><li><span class="ev-size">10²⁵ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/cosmicweb/">The Cosmic Web</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">Galaxies strung along filaments around vast empty voids: the largest pattern in the universe.</span></li><li><span class="ev-size">perhaps 10 billion light-years long</span><span class="ev-name">The Hercules-Corona Borealis Great Wall</span><span class="ev-cls">Claimed, debated</span><span class="ev-line">Possibly the largest structure known. Whether it is one structure is still argued.</span></li><li><span class="ev-size">10²⁷ m</span><span class="ev-name"><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/realms/universe/">The Observable Universe</a></span><span class="ev-cls">A realm of FROM WITHIN</span><span class="ev-line">Everything whose light has had time to reach us: about 93 billion light-years across.</span></li></ol>
+      </details>
+    </section>
+
+    <div class="m-page">
+      
+
+      <section class="m-section catalogue" id="catalogue" aria-labelledby="ex-title">
+        <p class="m-kicker">Permanent exhibitions</p>
+        <h2 id="ex-title">The catalogue</h2>
+        <p class="m-section-intro">Every exhibition receives a permanent number when it is reserved. Numbers are never reused, and featuring an exhibition never changes its number.</p>
+        <ol class="doors">
+          <li class="door sealed" style="--c1:120,140,200;--c2:90,96,150;--c3:200,210,240">
+            <div class="door-ap" aria-hidden="true"><svg class="iris" viewBox="-100 -100 200 200"><circle class="iris-ring" r="98"/><g class="blades"><path d="M0.50,0.00 L48.00,83.14 A96 96 0 0 1 -24.85,92.73 L0.35,0.35 Z"/><path d="M0.35,0.35 L-24.85,92.73 A96 96 0 0 1 -83.14,48.00 L0.00,0.50 Z"/><path d="M0.00,0.50 L-83.14,48.00 A96 96 0 0 1 -92.73,-24.85 L-0.35,0.35 Z"/><path d="M-0.35,0.35 L-92.73,-24.85 A96 96 0 0 1 -48.00,-83.14 L-0.50,0.00 Z"/><path d="M-0.50,0.00 L-48.00,-83.14 A96 96 0 0 1 24.85,-92.73 L-0.35,-0.35 Z"/><path d="M-0.35,-0.35 L24.85,-92.73 A96 96 0 0 1 83.14,-48.00 L-0.00,-0.50 Z"/><path d="M-0.00,-0.50 L83.14,-48.00 A96 96 0 0 1 92.73,24.85 L0.35,-0.35 Z"/><path d="M0.35,-0.35 L92.73,24.85 A96 96 0 0 1 48.00,83.14 L0.50,-0.00 Z"/></g></svg></div>
+            <div class="door-text">
+              <p class="door-acc">Exhibit 000</p>
+              <h3 class="m-ap m-ap-entry">The Limits of Reality</h3>
+              <p>Reserved. Described by the museum as a mathematical exhibition on higher-dimensional geometry, hidden structures and the limits of observation. Not yet published; nothing is shown in its place.</p>
+              <p class="door-state"><span class="m-state">Reserved</span></p>
+            </div>
+          </li>
+          <li class="door open" style="--c1:255,120,170;--c2:160,110,255;--c3:255,200,130">
+            <a class="door-ap door-portal" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/" tabindex="-1" aria-hidden="true" data-verb="Enter">
+              <span class="door-window"><img class="door-plate" src="./assets/plates/vessel.webp" alt="" width="800" height="500" loading="lazy" decoding="async" /></span>
+              <svg class="iris" viewBox="-100 -100 200 200"><circle class="iris-ring" r="98"/><g class="blades"><path d="M62.00,0.00 L48.00,83.14 A96 96 0 0 1 -24.85,92.73 L43.84,43.84 Z"/><path d="M43.84,43.84 L-24.85,92.73 A96 96 0 0 1 -83.14,48.00 L0.00,62.00 Z"/><path d="M0.00,62.00 L-83.14,48.00 A96 96 0 0 1 -92.73,-24.85 L-43.84,43.84 Z"/><path d="M-43.84,43.84 L-92.73,-24.85 A96 96 0 0 1 -48.00,-83.14 L-62.00,0.00 Z"/><path d="M-62.00,0.00 L-48.00,-83.14 A96 96 0 0 1 24.85,-92.73 L-43.84,-43.84 Z"/><path d="M-43.84,-43.84 L24.85,-92.73 A96 96 0 0 1 83.14,-48.00 L-0.00,-62.00 Z"/><path d="M-0.00,-62.00 L83.14,-48.00 A96 96 0 0 1 92.73,24.85 L43.84,-43.84 Z"/><path d="M43.84,-43.84 L92.73,24.85 A96 96 0 0 1 48.00,83.14 L62.00,-0.00 Z"/></g></svg>
+            </a>
+            <div class="door-text">
+              <p class="door-acc">Exhibit 001</p>
+              <h3 class="m-ap m-ap-entry"><a class="door-enter" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/">FROM WITHIN</a></h3>
+              <p>Between the infinitesimal and the unimaginable, there is you.</p>
+              <p class="m-small">Collections: <a href="https://staging.things-unimagined.pages.dev/collections/reality-and-universe/">Reality &amp; Universe</a>, <a href="https://staging.things-unimagined.pages.dev/collections/life-and-emergence/">Life &amp; Emergence</a>, <a href="https://staging.things-unimagined.pages.dev/collections/invisible-systems/">Invisible Systems</a></p>
+              <p class="door-state"><span class="m-state open">Release candidate</span><span class="m-state open">Featured</span><span class="door-ed">First Edition</span></p>
+              <div class="door-actions">
+                <a class="m-btn door-enter magnetic" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/" target="_blank" rel="noopener" data-verb="Enter">Enter FROM WITHIN <span aria-hidden="true">→</span></a>
+                <button class="m-btn quiet magnetic" type="button" data-preview-exhibit="from-within" data-verb="Preview">Motion Preview</button>
+              </div>
+            </div>
+          </li>
+          <li class="door open-veil" style="--c1:90,235,180;--c2:118,136,255;--c3:199,218,88">
+            <a class="door-ap door-portal" href="https://nativesequence.github.io/veil-preview/lab.html" data-preview-exhibit="dark-forest" data-verb="Preview">
+              <span class="door-window"><img class="door-plate" src="./assets/previews/dark-forest-thumb.jpg" alt="DARK FOREST (VEIL) persistent shared universe preview" width="800" height="500" loading="lazy" decoding="async" /></span>
+              <svg class="iris" viewBox="-100 -100 200 200"><circle class="iris-ring" r="98"/><g class="blades"><path d="M62.00,0.00 L48.00,83.14 A96 96 0 0 1 -24.85,92.73 L43.84,43.84 Z"/><path d="M43.84,43.84 L-24.85,92.73 A96 96 0 0 1 -83.14,48.00 L0.00,62.00 Z"/><path d="M0.00,62.00 L-83.14,48.00 A96 96 0 0 1 -92.73,-24.85 L-43.84,43.84 Z"/><path d="M-43.84,43.84 L-92.73,-24.85 A96 96 0 0 1 -48.00,-83.14 L-62.00,0.00 Z"/><path d="M-62.00,0.00 L-48.00,-83.14 A96 96 0 0 1 24.85,-92.73 L-43.84,-43.84 Z"/><path d="M-43.84,-43.84 L24.85,-92.73 A96 96 0 0 1 83.14,-48.00 L-0.00,-62.00 Z"/><path d="M-0.00,-62.00 L83.14,-48.00 A96 96 0 0 1 92.73,24.85 L43.84,-43.84 Z"/><path d="M43.84,-43.84 L92.73,24.85 A96 96 0 0 1 48.00,83.14 L62.00,-0.00 Z"/></g></svg>
+            </a>
+            <div class="door-text">
+              <p class="door-acc">Exhibit 002</p>
+              <h3 class="m-ap m-ap-entry"><a href="https://nativesequence.github.io/veil-preview/lab.html" target="_blank" rel="noopener">DARK FOREST (VEIL)</a></h3>
+              <p>A persistent shared universe of drifting probes, faint spatial transmissions, and real-time acoustics.</p>
+              <p class="m-small">Collections: <a href="https://staging.things-unimagined.pages.dev/collections/reality-and-universe/" target="_blank" rel="noopener">Reality &amp; Universe</a>, <a href="https://staging.things-unimagined.pages.dev/collections/beyond-the-possible/" target="_blank" rel="noopener">Beyond the Possible</a></p>
+              <p class="door-state"><span class="m-state open">Persistent World</span><span class="door-ed">Lab Preview</span></p>
+              <div class="door-actions">
+                <a class="m-btn magnetic" href="https://nativesequence.github.io/veil-preview/lab.html" target="_blank" rel="noopener" data-verb="Launch">Launch VEIL <span aria-hidden="true">→</span></a>
+                <button class="m-btn quiet magnetic" type="button" data-preview-exhibit="dark-forest" data-verb="Preview">Motion Preview</button>
+              </div>
+            </div>
+          </li>
+        </ol>
+        <p class="m-actions"><a class="m-btn quiet" href="https://staging.things-unimagined.pages.dev/exhibitions/" target="_blank" rel="noopener">The full catalogue</a></p>
+      </section>
+
+      <section class="m-section" id="collections" aria-labelledby="col-title">
+        <p class="m-kicker">Seven permanent collections</p>
+        <h2 id="col-title" class="m-ap">The territory of the museum</h2>
+        <p class="m-section-intro">The collections map the intellectual territory Things Unimagined will explore. One holds an open exhibition today; the others are established, and each says honestly what it contains.</p>
+        <div class="vit">
+          <div class="vit-stage" aria-hidden="true" data-verb="Drag">
+            <canvas class="vit-sky"></canvas>
+            <span class="vit-floor"></span>
+            <span class="vit-lamp"></span>
+            <div class="vit-lean">
+              <div class="vit-ring">
+                <div class="vit-slab s-open" data-i="0" data-mode="c01" data-mverb="Bend light" style="--i:0;--c1:118,142,255;--c2:214,104,255;--c3:255,198,122">
+                <span class="vit-pool"></span>
+                <div class="vit-body">
+                  <span class="vit-face vit-back"><b>01</b></span>
+                  <span class="vit-art"><canvas></canvas></span>
+                  <span class="vit-face vit-front"></span>
+                  <span class="vit-head"><b>01</b><i>Open now</i></span>
+                  <span class="vit-plate"><span class="vit-t m-ap">Reality &amp; Universe</span><span class="vit-m">Gravitational lensing</span><span class="vit-q"></span><em>In FROM WITHIN</em></span>
+                </div>
+              </div>
+                <div class="vit-slab s-mixed" data-i="1" data-mode="c02" data-mverb="Turn" style="--i:1;--c1:70,222,204;--c2:255,206,104;--c3:160,128,255">
+                <span class="vit-pool"></span>
+                <div class="vit-body">
+                  <span class="vit-face vit-back"><b>02</b></span>
+                  <span class="vit-art"><canvas></canvas></span>
+                  <span class="vit-face vit-front"></span>
+                  <span class="vit-head"><b>02</b><i>Experiments and Atlas entries</i></span>
+                  <span class="vit-plate"><span class="vit-t m-ap">Mathematics &amp; Infinity</span><span class="vit-m">Phyllotaxis</span><span class="vit-q"></span></span>
+                </div>
+              </div>
+                <div class="vit-slab s-explored" data-i="2" data-mode="c03" data-mverb="Scatter" style="--i:2;--c1:168,240,104;--c2:255,118,140;--c3:96,226,176">
+                <span class="vit-pool"></span>
+                <div class="vit-body">
+                  <span class="vit-face vit-back"><b>03</b></span>
+                  <span class="vit-art"><canvas></canvas></span>
+                  <span class="vit-face vit-front"></span>
+                  <span class="vit-head"><b>03</b><i>Explored in FROM WITHIN</i></span>
+                  <span class="vit-plate"><span class="vit-t m-ap">Life &amp; Emergence</span><span class="vit-m">Flocking</span><span class="vit-q"></span><em>In FROM WITHIN</em></span>
+                </div>
+              </div>
+                <div class="vit-slab s-atlas" data-i="3" data-mode="c04" data-mverb="Fire" style="--i:3;--c1:168,116,255;--c2:86,214,255;--c3:255,138,216">
+                <span class="vit-pool"></span>
+                <div class="vit-body">
+                  <span class="vit-face vit-back"><b>04</b></span>
+                  <span class="vit-art"><canvas></canvas></span>
+                  <span class="vit-face vit-front"></span>
+                  <span class="vit-head"><b>04</b><i>Atlas entries</i></span>
+                  <span class="vit-plate"><span class="vit-t m-ap">Mind &amp; Intelligence</span><span class="vit-m">An excitable medium</span><span class="vit-q"></span></span>
+                </div>
+              </div>
+                <div class="vit-slab s-empty" data-i="4" data-mode="c05" data-mverb="Grow" style="--i:4;--c1:255,168,78;--c2:255,96,122;--c3:255,232,164">
+                <span class="vit-pool"></span>
+                <div class="vit-body">
+                  <span class="vit-face vit-back"><b>05</b></span>
+                  <span class="vit-art"><canvas></canvas></span>
+                  <span class="vit-face vit-front"></span>
+                  <span class="vit-head"><b>05</b><i>Established; nothing published yet</i></span>
+                  <span class="vit-plate"><span class="vit-t m-ap">Civilization &amp; Tomorrow</span><span class="vit-m">Growth by chance</span><span class="vit-q"></span></span>
+                </div>
+              </div>
+                <div class="vit-slab s-explored" data-i="5" data-mode="c06" data-mverb="Pull" style="--i:5;--c1:76,196,255;--c2:255,88,200;--c3:204,255,240">
+                <span class="vit-pool"></span>
+                <div class="vit-body">
+                  <span class="vit-face vit-back"><b>06</b></span>
+                  <span class="vit-art"><canvas></canvas></span>
+                  <span class="vit-face vit-front"></span>
+                  <span class="vit-head"><b>06</b><i>Explored in FROM WITHIN</i></span>
+                  <span class="vit-plate"><span class="vit-t m-ap">Invisible Systems</span><span class="vit-m">Field lines</span><span class="vit-q"></span><em>In FROM WITHIN</em></span>
+                </div>
+              </div>
+                <div class="vit-slab s-atlas" data-i="6" data-mode="c07" data-mverb="Invert" style="--i:6;--c1:255,120,208;--c2:118,222,255;--c3:204,162,255">
+                <span class="vit-pool"></span>
+                <div class="vit-body">
+                  <span class="vit-face vit-back"><b>07</b></span>
+                  <span class="vit-art"><canvas></canvas></span>
+                  <span class="vit-face vit-front"></span>
+                  <span class="vit-head"><b>07</b><i>Atlas entries</i></span>
+                  <span class="vit-plate"><span class="vit-t m-ap">Beyond the Possible</span><span class="vit-m">Circle inversion</span><span class="vit-q"></span></span>
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+          <div class="tm-tour js-only" role="group" aria-label="Explore the seven collections">
+            <button class="tm-step tm-prev" type="button" aria-label="Previous collection" data-verb="Previous">‹</button>
+            <span class="tm-pips"><button class="tm-pip" type="button" data-i="0" aria-label="Collection 01">01</button><button class="tm-pip" type="button" data-i="1" aria-label="Collection 02">02</button><button class="tm-pip" type="button" data-i="2" aria-label="Collection 03">03</button><button class="tm-pip" type="button" data-i="3" aria-label="Collection 04">04</button><button class="tm-pip" type="button" data-i="4" aria-label="Collection 05">05</button><button class="tm-pip" type="button" data-i="5" aria-label="Collection 06">06</button><button class="tm-pip" type="button" data-i="6" aria-label="Collection 07">07</button></span>
+            <button class="tm-step tm-next" type="button" aria-label="Next collection" data-verb="Next">›</button>
+            <p class="tm-tour-text" aria-live="polite"><b>Explore all seven</b> Drag the ring, choose a number or use the arrows</p>
+          </div>
+          <p class="tm-legend js-only">Each collection has its own colours and its own model. Click the front card to step inside.</p>
+          <ol class="tm-index">
+            <li class="tm-item s-open" data-i="0">
+              <h3><button class="tm-head" type="button" aria-expanded="false" aria-controls="tm-b0" data-verb="Open"><span class="tm-num">01</span><span class="tm-title">Reality &amp; Universe</span><span class="tm-state">Open now</span></button></h3>
+              <div class="tm-body" id="tm-b0">
+                <p>Space, time, matter and scale, from the Planck length to the cosmic horizon.</p>
+                <p><a class="ex" href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/">Exhibit 001 · FROM WITHIN</a></p>
+                <p class="tm-links"><a class="m-link" href="https://staging.things-unimagined.pages.dev/collections/reality-and-universe/">Visit Reality &amp; Universe →</a></p>
+                <p class="tm-enter-p js-only"><button class="tm-enter" type="button" data-i="0" data-verb="Enter">Enter the vitrine</button></p>
+                <p class="tm-sig">On the card · Gravitational lensing. A mass bends the light of the stars behind it into arcs and rings. The pointer is the mass. Explored in Exhibit 001, FROM WITHIN.</p>
+              </div>
+            </li>
+            <li class="tm-item s-mixed" data-i="1">
+              <h3><button class="tm-head" type="button" aria-expanded="false" aria-controls="tm-b1" data-verb="Open"><span class="tm-num">02</span><span class="tm-title">Mathematics &amp; Infinity</span><span class="tm-state">Experiments and Atlas entries</span></button></h3>
+              <div class="tm-body" id="tm-b1">
+                <p>Number, pattern, proof and the infinite, made tangible.</p>
+                
+                <p class="tm-links"><a class="m-link" href="https://staging.things-unimagined.pages.dev/collections/mathematics-and-infinity/">Visit Mathematics &amp; Infinity →</a></p>
+                <p class="tm-enter-p js-only"><button class="tm-enter" type="button" data-i="1" data-verb="Enter">Enter the vitrine</button></p>
+                <p class="tm-sig">On the card · Phyllotaxis. Each seed turns a fixed angle from the last. Move sideways to change the angle: at the golden angle, about 137.5°, the seeds pack most evenly.</p>
+              </div>
+            </li>
+            <li class="tm-item s-explored" data-i="2">
+              <h3><button class="tm-head" type="button" aria-expanded="false" aria-controls="tm-b2" data-verb="Open"><span class="tm-num">03</span><span class="tm-title">Life &amp; Emergence</span><span class="tm-state">Explored in FROM WITHIN</span></button></h3>
+              <div class="tm-body" id="tm-b2">
+                <p>How simple rules give rise to cells, organisms and ecosystems.</p>
+                
+                <p class="tm-links"><a class="m-link" href="https://staging.things-unimagined.pages.dev/collections/life-and-emergence/">Visit Life &amp; Emergence →</a></p>
+                <p class="tm-enter-p js-only"><button class="tm-enter" type="button" data-i="2" data-verb="Enter">Enter the vitrine</button></p>
+                <p class="tm-sig">On the card · Flocking. Each bird follows three rules: keep apart, match its neighbours, stay close. No bird leads. The pointer is a hawk. Explored in Exhibit 001, FROM WITHIN.</p>
+              </div>
+            </li>
+            <li class="tm-item s-atlas" data-i="3">
+              <h3><button class="tm-head" type="button" aria-expanded="false" aria-controls="tm-b3" data-verb="Open"><span class="tm-num">04</span><span class="tm-title">Mind &amp; Intelligence</span><span class="tm-state">Atlas entries</span></button></h3>
+              <div class="tm-body" id="tm-b3">
+                <p>Perception, memory, consciousness, and the machines built to think.</p>
+                
+                <p class="tm-links"><a class="m-link" href="https://staging.things-unimagined.pages.dev/collections/mind-and-intelligence/">Visit Mind &amp; Intelligence →</a></p>
+                <p class="tm-enter-p js-only"><button class="tm-enter" type="button" data-i="3" data-verb="Enter">Enter the vitrine</button></p>
+                <p class="tm-sig">On the card · An excitable medium. A cell fires when its neighbours push it past a threshold, then must recover before it can fire again. Media like this carry the travelling waves and spirals seen in nerve and heart tissue. Touch to fire.</p>
+              </div>
+            </li>
+            <li class="tm-item s-empty" data-i="4">
+              <h3><button class="tm-head" type="button" aria-expanded="false" aria-controls="tm-b4" data-verb="Open"><span class="tm-num">05</span><span class="tm-title">Civilization &amp; Tomorrow</span><span class="tm-state">Established; nothing published yet</span></button></h3>
+              <div class="tm-body" id="tm-b4">
+                <p>Tools, cities and knowledge, and the futures they make possible.</p>
+                
+                <p class="tm-links"><a class="m-link" href="https://staging.things-unimagined.pages.dev/collections/civilization-and-tomorrow/">Visit Civilization &amp; Tomorrow →</a></p>
+                <p class="tm-enter-p js-only"><button class="tm-enter" type="button" data-i="4" data-verb="Enter">Enter the vitrine</button></p>
+                <p class="tm-sig">On the card · Growth by chance. Wandering particles stick where they first touch the cluster. The branching it builds has been used to model how cities spread. It grows toward the pointer.</p>
+              </div>
+            </li>
+            <li class="tm-item s-explored" data-i="5">
+              <h3><button class="tm-head" type="button" aria-expanded="false" aria-controls="tm-b5" data-verb="Open"><span class="tm-num">06</span><span class="tm-title">Invisible Systems</span><span class="tm-state">Explored in FROM WITHIN</span></button></h3>
+              <div class="tm-body" id="tm-b5">
+                <p>The networks, fields and flows that shape the world unseen.</p>
+                
+                <p class="tm-links"><a class="m-link" href="https://staging.things-unimagined.pages.dev/collections/invisible-systems/">Visit Invisible Systems →</a></p>
+                <p class="tm-enter-p js-only"><button class="tm-enter" type="button" data-i="5" data-verb="Enter">Enter the vitrine</button></p>
+                <p class="tm-sig">On the card · Field lines. Lines of force run from positive to negative charge. The pointer carries a charge; click to flip its sign. Explored in Exhibit 001, FROM WITHIN.</p>
+              </div>
+            </li>
+            <li class="tm-item s-atlas" data-i="6">
+              <h3><button class="tm-head" type="button" aria-expanded="false" aria-controls="tm-b6" data-verb="Open"><span class="tm-num">07</span><span class="tm-title">Beyond the Possible</span><span class="tm-state">Atlas entries</span></button></h3>
+              <div class="tm-body" id="tm-b6">
+                <p>Ideas at the edge of knowledge, with speculation clearly labelled.</p>
+                
+                <p class="tm-links"><a class="m-link" href="https://staging.things-unimagined.pages.dev/collections/beyond-the-possible/">Visit Beyond the Possible →</a></p>
+                <p class="tm-enter-p js-only"><button class="tm-enter" type="button" data-i="6" data-verb="Enter">Enter the vitrine</button></p>
+                <p class="tm-sig">On the card · Circle inversion. Inside the circle each point swaps with its mirror across the rim. Every straight line comes back as a circle.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      </div>
+    <div class="band-light">
+      <div class="m-page">
+      <section class="m-section" aria-labelledby="know-title">
+        <p class="m-kicker">Knowledge and preservation</p>
+        <h2 id="know-title">Behind every artwork, the evidence</h2>
+        <div class="m-diptych">
+          <div><h3><a href="https://staging.things-unimagined.pages.dev/atlas/" style="color:inherit;text-decoration:none">Scientific Atlas</a></h3><p>The museum’s readable knowledge layer: 19 realms and 7 threads, each with its measurements, mathematics, classifications, limitations and references. It works without JavaScript and without a graphics processor.</p><p class="m-actions"><a class="m-btn" href="https://staging.things-unimagined.pages.dev/atlas/">Open the Atlas</a></p></div>
+          <div><h3><a href="https://staging.things-unimagined.pages.dev/archive/" style="color:inherit;text-decoration:none">Reality Archive</a></h3><p>Keep the places you discover, with your own notes, on your own device. Reopen them, share their links, export them to a file. Nothing is sent to the museum. The archive also holds the museum’s public release records and original computational plates.</p><p class="m-actions"><a class="m-btn" href="https://staging.things-unimagined.pages.dev/archive/">Open the Archive</a></p></div>
+        </div>
+      </section>
+
+      <section class="m-section" aria-labelledby="for-title" data-field-zone="reading">
+        <p class="m-kicker">Investigate, teach, collaborate</p>
+        <h2 id="for-title">For every kind of curiosity</h2>
+        <div class="m-columns">
+          <section><h3><a href="https://staging.things-unimagined.pages.dev/experiments/" style="color:inherit">Experiments</a></h3><p>3 focused investigations, each built on one real computation: comparing scales across sixty-two orders of magnitude, the probability cloud of hydrogen’s electron, and Kepler’s equal areas in equal times.</p></section>
+          <section><h3><a href="https://staging.things-unimagined.pages.dev/education/" style="color:inherit">Education</a></h3><p>4 guides for families, teachers and independent learners, with questions and activities that use the exhibition as it is. No accounts.</p></section>
+          <section><h3><a href="https://staging.things-unimagined.pages.dev/research/" style="color:inherit">Research and methodology</a></h3><p>How the museum classifies what it shows, where its 91 references come from, and every correction it has made.</p></section>
+          <section><h3><a href="https://staging.things-unimagined.pages.dev/collaborate/" style="color:inherit">Collaborate</a></h3><p>For scientists, educators, museums, artists and institutions: the kinds of collaboration Things Unimagined is open to.</p></section>
+        </div>
+      </section>
+      </div>
+    </div>
+
+    <section class="m-statement tally" aria-labelledby="why-title">
+      <h2 id="why-title" class="visually-hidden">Why the museum exists</h2>
+      <blockquote class="m-ap">Every exhibit says what is <span class="nw"><button class="tally-word" type="button" data-k="measured" aria-pressed="false">measured</button>,</span> what is <button class="tally-word" type="button" data-k="computed" aria-pressed="false">computed</button> and what is <span class="nw"><button class="tally-word" type="button" data-k="imagined" aria-pressed="false">imagined</button>.</span></blockquote>
+      <div class="tally-body">
+        <p class="tally-kicker">This page, counted: the 52 stops on the scale you just travelled</p>
+        <ul class="tally-cols">
+          <li data-k="measured"><span class="tally-n" data-n="28">28</span><span class="tally-l">measured</span><span class="tally-d">Sizes found by measurement, from a uranium nucleus to the distance to Andromeda.</span></li>
+          <li data-k="computed"><span class="tally-n" data-n="4">4</span><span class="tally-l">computed</span><span class="tally-d">Worked out from the laws of physics or from measured energies: the electron cloud, uranium's innermost electrons, two wavelengths.</span></li>
+          <li data-k="imagined"><span class="tally-n" data-n="19">19</span><span class="tally-l">imagined</span><span class="tally-d">Labelled as such: the drawings of 18 realms are interpretations (their sizes are measured), and one stop is still theory.</span></li>
+        </ul>
+        <div class="tally-ruler" aria-hidden="true"><span class="t-imagined" style="--x:1.13%" title="Spacetime Foam"></span><span class="t-imagined" style="--x:6.03%" title="Where the forces may unite"></span><span class="t-computed" style="--x:14.43%" title="The most energetic particle ever detected"></span><span class="t-computed" style="--x:19.44%" title="The most energetic neutrino ever recorded"></span><span class="t-measured" style="--x:21.43%" title="The electron, if it has a size"></span><span class="t-measured" style="--x:26.19%" title="The finest distance ever resolved"></span><span class="t-imagined" style="--x:28.40%" title="The Neutrino Wind"></span><span class="t-imagined" style="--x:32.90%" title="Quarks &amp; Gluon Fire"></span><span class="t-measured" style="--x:34.41%" title="A uranium nucleus"></span><span class="t-computed" style="--x:37.43%" title="The innermost electrons of uranium"></span><span class="t-computed" style="--x:41.06%" title="The Electron Cloud"></span><span class="t-measured" style="--x:42.06%" title="A buckyball"></span><span class="t-imagined" style="--x:42.54%" title="The Living Helix"></span><span class="t-imagined" style="--x:43.33%" title="Molecular Machinery"></span><span class="t-measured" style="--x:44.29%" title="A ribosome"></span><span class="t-measured" style="--x:45.24%" title="SARS-CoV-2"></span><span class="t-measured" style="--x:47.30%" title="An E. coli bacterium"></span><span class="t-imagined" style="--x:48.24%" title="The Living Cell"></span><span class="t-measured" style="--x:49.76%" title="The width of a human hair"></span><span class="t-imagined" style="--x:51.11%" title="The Neural Web"></span><span class="t-measured" style="--x:52.06%" title="A snow crystal"></span><span class="t-measured" style="--x:53.46%" title="A honeybee"></span><span class="t-measured" style="--x:55.21%" title="Your hand"></span><span class="t-imagined" style="--x:56.71%" title="You · The Warm Vessel"></span><span class="t-measured" style="--x:58.57%" title="A blue whale"></span><span class="t-measured" style="--x:59.40%" title="General Sherman, a giant sequoia"></span><span class="t-measured" style="--x:60.35%" title="The Eiffel Tower"></span><span class="t-measured" style="--x:62.62%" title="Mount Everest"></span><span class="t-measured" style="--x:63.22%" title="Manhattan"></span><span class="t-measured" style="--x:65.40%" title="A hurricane"></span><span class="t-measured" style="--x:66.73%" title="The Moon"></span><span class="t-imagined" style="--x:67.63%" title="The Pale Horizon"></span><span class="t-measured" style="--x:69.30%" title="Jupiter"></span><span class="t-measured" style="--x:70.46%" title="The Moon's orbit"></span><span class="t-measured" style="--x:70.86%" title="The Sun"></span><span class="t-measured" style="--x:74.57%" title="Earth's orbit"></span><span class="t-imagined" style="--x:76.90%" title="The Solar System"></span><span class="t-measured" style="--x:77.87%" title="The heliosphere"></span><span class="t-measured" style="--x:81.71%" title="One light-year"></span><span class="t-imagined" style="--x:82.49%" title="The Oort Cloud"></span><span class="t-imagined" style="--x:83.90%" title="The Nebular Nursery"></span><span class="t-measured" style="--x:85.16%" title="Omega Centauri"></span><span class="t-imagined" style="--x:87.29%" title="The Stellar Neighborhood"></span><span class="t-measured" style="--x:88.86%" title="The Large Magellanic Cloud"></span><span class="t-imagined" style="--x:89.63%" title="The Milky Way"></span><span class="t-measured" style="--x:91.87%" title="Andromeda, and the distance to it"></span><span class="t-imagined" style="--x:92.79%" title="The Local Group"></span><span class="t-measured" style="--x:93.30%" title="The Coma Cluster"></span><span class="t-imagined" style="--x:95.56%" title="Laniakea Supercluster"></span><span class="t-imagined" style="--x:96.25%" title="The Cosmic Web"></span><span class="t-claimed" style="--x:97.59%" title="The Hercules-Corona Borealis Great Wall"></span><span class="t-imagined" style="--x:99.13%" title="The Observable Universe"></span></div>
+        <p class="tally-out" aria-live="polite">And one is a claim still debated: the Hercules-Corona Borealis Great Wall. Choose a word above to see where each kind of knowledge sits on the scale.</p>
+      </div>
+      <p>Things Unimagined exists so that people can experience ideas that are too large, too small or too strange for ordinary intuition, and then understand them. It is an independent, experimental digital museum: wonder first, then discovery, then knowledge, and a record kept of all three. <a href="https://staging.things-unimagined.pages.dev/about/">About the museum</a>.</p>
+    </section>
+
+    <section id="matter-finale" class="matter-finale" aria-labelledby="matter-title">
+      <canvas id="matter-canvas" aria-hidden="true" data-verb="Hold &amp; drag"></canvas>
+      <div class="matter-overlay">
+        <p class="m-kicker">Interactive matter sandbox · Off-main-thread PIC/FLIP fluid</p>
+        <h2 id="matter-title" class="m-ap">Curiosity in motion</h2>
+        <p>Every particle obeys incompressible fluid dynamics computed off the main thread. Sweep through the field, or press and hold to emit new matter into the gallery floor.</p>
+      </div>
+      <div class="matter-bar">
+        <span class="matter-hint">HOLD &amp; DRAG TO EMIT MATTER</span>
+        <div class="matter-meta">
+          <span id="matter-count">PIC/FLIP WORKER · READY</span>
+          <button id="matter-reset" class="matter-reset magnetic" type="button" data-verb="Reset">Reset Field</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="m-foot">
+    <div class="m-foot-grid">
+      <div>
+        <a class="m-foot-mark" data-brand="museum-mark" href="#scale"><span class="m-vh">Things Unimagined</span><img src="./assets/brand/aperture-emblem-bone.svg" alt="" width="18" height="74" loading="lazy" decoding="async" /><img class="m-foot-word" src="./assets/brand/aperture-horizontal-bone.svg" alt="" width="159" height="36" loading="lazy" decoding="async" /></a>
+        <p class="m-foot-sig m-ap">Beyond the imaginable.</p>
+        <p class="m-foot-tag">An interactive museum of extraordinary ideas.</p>
+        <p class="m-principles">Wonder · Discovery · Knowledge · Preservation</p>
+        <div class="m-foot-contact"><h2>Start a conversation</h2><p>Christian Gregory, Founder & Managing Partner</p><ul><li><a href="tel:+17707505607">Call (770) 750-5607</a></li><li><a href="sms:+17707505607">Text (770) 750-5607</a></li><li><a href="https://calendar.app.google/QXoht2oVgq6gghKy9" rel="noopener">Book a conversation</a></li></ul></div>
+      </div>
+      <nav aria-label="Visit"><h2>Visit</h2><ul><li><a href="https://staging.things-unimagined.pages.dev/exhibitions/">Exhibitions</a></li><li><a href="https://staging.things-unimagined.pages.dev/collections/">Collections</a></li><li><a href="https://staging.things-unimagined.pages.dev/atlas/">Scientific Atlas</a></li><li><a href="https://staging.things-unimagined.pages.dev/experiments/">Experiments</a></li><li><a href="https://staging.things-unimagined.pages.dev/archive/">Reality Archive</a></li></ul></nav>
+      <nav aria-label="Institution"><h2>Institution</h2><ul><li><a href="https://staging.things-unimagined.pages.dev/education/">Education</a></li><li><a href="https://staging.things-unimagined.pages.dev/research/">Research</a></li><li><a href="https://staging.things-unimagined.pages.dev/collaborate/">Collaborate</a></li><li><a href="https://staging.things-unimagined.pages.dev/about/">About</a></li><li><a href="https://staging.things-unimagined.pages.dev/research/corrections/">Corrections</a></li></ul></nav>
+      <nav aria-label="Policies"><h2>Policies</h2><ul><li><a href="https://staging.things-unimagined.pages.dev/privacy/">Privacy</a></li><li><a href="https://staging.things-unimagined.pages.dev/accessibility/">Accessibility</a></li><li><a href="https://staging.things-unimagined.pages.dev/notices/">Copyright and licences</a></li><li><a href="https://staging.things-unimagined.pages.dev/exhibitions/from-within/credits/">Credits and sources</a></li></ul></nav>
+    </div>
+    <div class="m-foot-legal">
+      <p>© 2026 Things Unimagined. Things Unimagined is an independent, commercially operated experimental digital museum. Its original code and computational artwork are proprietary; third-party data and fonts keep their own licences (<a href="https://staging.things-unimagined.pages.dev/notices/">copyright and licences</a>).</p>
+      <p>Scientific text is checked against published sources by the museum. It has not yet been reviewed by an outside specialist.</p>
+      <button id="footer-top-btn" class="m-foot-top magnetic" type="button" data-verb="Top">↑ Back to 10⁰ m</button>
+    </div>
+  </footer>
+
+  <!-- Exhibition Detail Live Video Overlay (Prototype B) -->
+  <div id="exhibit-detail" class="detail-overlay" role="dialog" aria-modal="true" aria-labelledby="detail-title" aria-hidden="true" hidden>
+    <div class="detail-layout">
+      <div class="detail-copy">
+        <p id="detail-edition" class="m-kicker">EXHIBITION 001</p>
+        <h2 id="detail-title" class="detail-title m-ap">FROM WITHIN</h2>
+        <p id="detail-meta" class="detail-meta">2026 / THINGS UNIMAGINED</p>
+        <p id="detail-description" class="detail-description"></p>
+        <ul id="detail-specs" class="detail-specs"></ul>
+        <div class="detail-links">
+          <a id="detail-launch" class="m-btn magnetic" href="#" target="_blank" rel="noopener" data-verb="Launch">Launch Exhibition →</a>
+          <button id="detail-close" class="m-btn quiet magnetic" type="button" data-verb="Close">← Close Preview</button>
+        </div>
+      </div>
+      <figure class="detail-media-frame">
+        <video id="detail-video" class="detail-artwork" autoplay loop muted playsinline preload="metadata" aria-label="Exhibition live motion preview"></video>
+        <figcaption id="detail-tags" class="detail-tags"></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- Guided Discovery Drawer (Prototype B) -->
+  <aside id="discovery-drawer" class="discovery-drawer" aria-label="Guided exhibition discovery" aria-hidden="true" hidden>
+    <div class="disc-head">
+      <p class="discovery-heading">WHAT ARE YOU LOOKING FOR?</p>
+      <button id="discovery-close" class="disc-close" type="button" aria-label="Close discovery panel">ESC</button>
+    </div>
+    <ul class="discovery-filters">
+      <li><button type="button" data-filter="all" class="is-active">All</button></li>
+      <li><button type="button" data-filter="exhibitions">Exhibitions</button></li>
+      <li><button type="button" data-filter="experiments">Experiments</button></li>
+      <li><button type="button" data-filter="collections">Collections</button></li>
+      <li><button type="button" data-filter="sound">Sound</button></li>
+      <li><button type="button" data-filter="persistent world">Persistent World</button></li>
+    </ul>
+    <form id="discovery-form" autocomplete="off">
+      <label for="discovery-input" class="m-vh">Search all 52 scale stops, experiments, collections, and exhibitions</label>
+      <input id="discovery-input" class="discovery-input" type="text" placeholder="ASK ME ANYTHING... (e.g. electron, lensing, dark forest, whale)" spellcheck="false" />
+    </form>
+    <p id="discovery-response" class="discovery-response" aria-live="polite"></p>
+    <ul id="discovery-results" class="discovery-results"></ul>
+  </aside>
+
+  <!-- Right-Edge Scroll Progress Indicator (Prototype A) -->
+  <div id="scroll-indicator" aria-hidden="true"><div id="scroll-indicator-bar"></div></div>
+
+  <!-- XOR Geometric Cutout Reveal + Exponential Odometer Preloader (Prototype A) -->
+  <canvas id="tu-transition" aria-hidden="true"></canvas>
+  <div id="tu-preloader" aria-hidden="true">
+    <div class="odo-wrap">
+      <span class="odo-kicker">THINGS UNIMAGINED · OPENING APERTURE</span>
+      <div class="odo-digits">
+        <span class="odo-digit"><span class="odo-num">0</span><span class="odo-num">0</span></span>
+        <span class="odo-digit"><span class="odo-num">0</span><span class="odo-num">0</span></span>
+        <span class="odo-digit"><span class="odo-num">0</span><span class="odo-num">0</span></span>
+        <span class="odo-pct">%</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

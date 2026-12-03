@@ -1,0 +1,75 @@
+/* Things Unimagined: the institutional shell (header, navigation, footer).
+   Loaded by every museum page and by FROM WITHIN's readable pages. It never touches the exhibition
+   itself. Every class is prefixed m- so it cannot collide with an exhibition's own styles.
+   Identity: The Aperture (docs/brand/aperture/, docs/BRANDING.md). */
+:root {
+  /* The Aperture palette (docs/brand/aperture/brand-tokens.json): Ink, Bone, Signal, Stone */
+  --m-void: #11110F; /* Ink */ --m-deep: #171715; --m-raise: #1E1E1B;
+  --m-ink: rgb(241 238 231 / 0.96); /* Bone #F1EEE7 */ --m-muted: rgb(241 238 231 / 0.78); --m-quiet: rgb(241 238 231 / 0.64);
+  --m-signal: #C7DA58; /* Signal: moments of discovery, active controls, never decoration */
+  --m-stone: #96958C; /* Stone: supporting material and metadata (6.28:1 on Ink) */
+  --m-gold: var(--m-signal); --m-cool: var(--m-stone); /* earlier names, kept so existing rules follow the new palette */
+  --m-line: rgb(241 238 231 / 0.14); --m-line-strong: rgb(241 238 231 / 0.28);
+  --m-gutter: clamp(16px, 4vw, 56px);
+  /* Lato Light for expressive headlines, Regular for body, Bold for actions; Georgia for the editorial voice;
+     monospace sparingly for indexing, labels and wayfinding */
+  --m-display: 'Lato', 'Lato Fallback', 'Helvetica Neue', Arial, sans-serif; --m-sans: 'Lato', 'Lato Fallback', 'Helvetica Neue', Arial, sans-serif;
+  --m-aperture: 'The Aperture', 'The Aperture Fallback', 'Lato', 'Lato Fallback', 'Helvetica Neue', Arial, sans-serif; /* proprietary display face: opt-in only (.m-ap) */
+  --m-serif: Georgia, 'Times New Roman', serif; --m-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
+}
+.m-skip { position: absolute; left: 12px; top: -80px; z-index: 30; padding: 10px 14px; border-radius: 0; background: var(--m-signal); color: var(--m-void); font: 14px var(--m-sans); }
+.m-skip:focus { top: 12px; }
+.m-head { position: relative; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 12px 28px; min-height: 76px; padding: 5px var(--m-gutter); border-bottom: 1px solid var(--m-line); font-family: var(--m-sans); }
+.m-brand { display: inline-flex; align-items: center; gap: 12px; flex: none; color: var(--m-ink); text-decoration: none; border-radius: 2px; }
+.m-brand img { display: block; width: 40px; height: 40px; }
+.m-brand .m-brand-word { width: auto; height: 28px; } /* the master wordmark in place of the typed name (founder's direction, 2026-11-28; below the kit's 640 px screen minimum) */
+.m-brand:hover .m-brand-word { opacity: 0.86; }
+.m-vh { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.m-menu-btn { display: none; min-height: 44px; min-width: 44px; padding: 0 16px; border: 1px solid var(--m-line-strong); border-radius: 0; background: transparent; color: var(--m-ink); font: 12px var(--m-mono); letter-spacing: 0.2em; text-transform: uppercase; cursor: pointer; }
+.m-nav { display: flex; align-items: center; gap: 4px 40px; margin: 0; padding: 0; border: 0; background: none; color: var(--m-muted); inset: auto; position: static; overflow: visible; width: auto; height: auto; }
+.m-nav ul { display: flex; flex-wrap: wrap; gap: 2px 22px; list-style: none; margin: 0; padding: 0; }
+.m-nav a { display: inline-block; padding: 10px 0; color: inherit; text-decoration: none; font-size: 14px; letter-spacing: 0.02em; }
+.m-nav .m-secondary a { color: var(--m-quiet); }
+.m-nav a:hover, .m-nav a[aria-current] { color: var(--m-ink); }
+.m-nav a[aria-current] { box-shadow: inset 0 -1px 0 var(--m-signal); }
+.m-nav-close { display: none; }
+:where(.m-head, .m-foot) :focus-visible { outline: 2px solid var(--m-gold); outline-offset: 3px; border-radius: 2px; }
+@media (max-width: 1180px) and (min-width: 761px) {
+  .m-nav .m-secondary { display: none; }
+}
+@media (max-width: 760px) {
+  .m-head { min-height: 64px; padding-top: 10px; padding-bottom: 10px; }
+  .m-menu-btn { display: inline-flex; align-items: center; }
+  .m-nav { display: none; }
+  .m-nav:popover-open { display: flex; flex-direction: column; align-items: stretch; gap: 0; position: fixed; inset: 0 0 auto auto; width: min(340px, 100vw); height: 100dvh; padding: max(20px, env(safe-area-inset-top)) 24px max(24px, env(safe-area-inset-bottom)); background: var(--m-deep); border-left: 1px solid var(--m-line); color: var(--m-ink); overflow-y: auto; }
+  .m-nav:popover-open::backdrop { background: oklch(4% 0.01 262 / 0.6); }
+  .m-nav:popover-open ul { flex-direction: column; gap: 0; }
+  .m-nav:popover-open .m-secondary { display: flex; margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--m-line); }
+  .m-nav:popover-open a { display: block; padding: 14px 2px; font-size: 14px; border-bottom: 1px solid var(--m-line); }
+  .m-nav:popover-open .m-nav-close { display: block; align-self: flex-end; min-height: 44px; padding: 0 14px; margin-bottom: 8px; border: 1px solid var(--m-line-strong); border-radius: 999px; background: transparent; color: var(--m-ink); font: 12px var(--m-mono); letter-spacing: 0.08em; text-transform: uppercase; }
+}
+.m-foot { margin-top: 0; padding: 56px var(--m-gutter) max(40px, env(safe-area-inset-bottom)); border-top: 1px solid var(--m-line); background: var(--m-void); color: var(--m-quiet); font: 14px/1.6 var(--m-sans); }
+.m-foot-grid { display: grid; grid-template-columns: minmax(220px, 1.4fr) repeat(3, minmax(140px, 1fr)); gap: 32px 40px; max-width: 1240px; }
+.m-foot h2 { margin: 0 0 10px; font: 400 11px var(--m-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--m-stone); }
+.m-foot ul { list-style: none; margin: 0; padding: 0; }
+.m-foot li a { display: inline-block; padding: 5px 0; color: var(--m-muted); text-decoration: none; }
+.m-foot li a:hover { color: var(--m-ink); text-decoration: underline; }
+.m-foot .m-foot-mark { display: inline-flex; align-items: center; gap: 16px; color: var(--m-ink); text-decoration: none; border-radius: 2px; }
+.m-foot .m-foot-mark img { display: block; width: 18px; height: auto; } /* full emblem: minimum 16 px wide */
+.m-foot .m-foot-mark .m-foot-word { width: auto; height: 36px; } /* the approved vector wordmark; never the name typed in a font */
+.m-foot .m-foot-sig { margin: 14px 0 0; color: var(--m-signal); font-size: 16px; }
+.m-foot .m-foot-sig.m-ap { font: 400 26px/1.05 var(--m-aperture); letter-spacing: 0.02em; } /* the signature closing statement */
+.m-foot .m-foot-tag { margin: 6px 0 0; font-family: var(--m-serif); font-size: 16px; color: var(--m-muted); }
+.m-foot .m-principles { margin-top: 14px; font: 11px var(--m-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--m-stone); }
+.m-foot-legal { max-width: 1240px; margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--m-line); font-size: 12.5px; color: var(--m-quiet); }
+.m-foot-legal p { margin: 4px 0; }
+.m-foot-legal a { color: var(--m-muted); }
+@media (max-width: 760px) { .m-foot-grid { grid-template-columns: 1fr 1fr; } .m-foot-grid > :first-child { grid-column: 1 / -1; } }
+@media (prefers-reduced-motion: no-preference) { .m-nav a, .m-brand { transition: color 0.2s ease; } }
+.m-foot-contact { margin-top: 26px; }
+.m-foot-contact p { margin: 0 0 4px; color: var(--m-muted); }
+
+/* THE UNSEEN FIELD: a decorative, fixed layer behind the page (docs/museum/UNSEEN_FIELD.md) */
+.m-field { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: -1; pointer-events: none; opacity: 0; transition: opacity 1.8s cubic-bezier(0.3, 0, 0.2, 1); contain: strict; }
+@media (prefers-reduced-motion: reduce) { .m-field { transition-duration: 0.01s; } }
+body[data-field] .m-head { background: var(--m-void); }

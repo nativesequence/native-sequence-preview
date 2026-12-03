@@ -1,0 +1,51 @@
+/* Things Unimagined — Local Typography Stack
+   The Aperture V2.1 (display opt-in .m-ap), Lato 300/400 (editorial body),
+   NBArchitekt 300/400/700 (spatial telemetry, scientific readouts, wayfinding) */
+
+@font-face {
+  font-family: 'The Aperture';
+  src: url('../assets/fonts/the-aperture-2.1.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lato';
+  src: url('../assets/fonts/lato-300.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lato';
+  src: url('../assets/fonts/lato-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'NBArchitekt';
+  src: url('../assets/fonts/nbarchitekt-light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'NBArchitekt';
+  src: url('../assets/fonts/nbarchitekt-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'NBArchitekt';
+  src: url('../assets/fonts/nbarchitekt-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
